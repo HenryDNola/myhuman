@@ -1,0 +1,588 @@
+{
+ "note": "Add a body system by adding one entry to \"systems\" plus its shapes and cards files.",
+ "systems": [
+  {
+   "id": "nerves",
+   "name": "Nerves",
+   "opacity": 1,
+   "thin": true,
+   "one": "nerve",
+   "groups": {
+    "core": {
+     "name": "Spinal cord and roots",
+     "color": "#f3e2a0"
+    },
+    "cranial": {
+     "name": "Head",
+     "color": "#ffa9c6"
+    },
+    "chest": {
+     "name": "Chest wall",
+     "color": "#8fd8c6"
+    },
+    "autonomic": {
+     "name": "Automatic (sympathetic)",
+     "color": "#e8dc55"
+    },
+    "shoulder": {
+     "name": "Shoulder and plexus",
+     "color": "#b7a0ff"
+    },
+    "median": {
+     "name": "Median",
+     "color": "#ff7d68"
+    },
+    "ulnar": {
+     "name": "Ulnar",
+     "color": "#55a8ff"
+    },
+    "radial": {
+     "name": "Radial and axillary",
+     "color": "#74d68b"
+    },
+    "muscul": {
+     "name": "Musculocutaneous",
+     "color": "#ffb33e"
+    },
+    "lumbar": {
+     "name": "Groin and outer thigh",
+     "color": "#b7a0ff"
+    },
+    "femoral": {
+     "name": "Femoral",
+     "color": "#ff7d68"
+    },
+    "obturator": {
+     "name": "Obturator",
+     "color": "#ffb33e"
+    },
+    "sacral": {
+     "name": "Buttock and pelvis",
+     "color": "#74d68b"
+    },
+    "sciatic": {
+     "name": "Sciatic trunk",
+     "color": "#74e6e4"
+    },
+    "tibial": {
+     "name": "Tibial",
+     "color": "#55a8ff"
+    },
+    "fibular": {
+     "name": "Fibular",
+     "color": "#ff86cf"
+    },
+    "neck": {
+     "name": "Neck",
+     "color": "#9be0ff"
+    },
+    "back": {
+     "name": "Back branches",
+     "color": "#d9b38c"
+    },
+    "teeth": {
+     "name": "Teeth and gums",
+     "color": "#ffc48a"
+    },
+    "eye": {
+     "name": "Eye, nose and palate",
+     "color": "#8ec7ff"
+    },
+    "throat": {
+     "name": "Throat and voice box",
+     "color": "#c9f08a"
+    },
+    "twig": {
+     "name": "Branches into muscles",
+     "color": "#ff9c5b"
+    }
+   },
+   "credit": "“Z-Anatomy - The libre 3D atlas of anatomy” (CC BY-SA 4.0), based on BodyParts3D; cranial nerves also draw on “Cranial Nerves and Foramina”, University of Dundee CAHID (CC BY 4.0). Moved to fit our bones, simplified and recoloured; these adapted shapes are shared under CC BY-SA 4.0. Nerves whose card says “drawn by us” are our own work"
+  },
+  {
+   "id": "skeleton",
+   "frame": true,
+   "by": "nerves",
+   "link": [
+    "Feeling carried by",
+    "Carries feeling from",
+    "tooth",
+    "teeth"
+   ],
+   "name": "Bones",
+   "opacity": 0.25,
+   "shade": 0.3,
+   "one": "bone",
+   "groups": {
+    "skull": {
+     "name": "Skull and jaw",
+     "color": "#efe4d2"
+    },
+    "teeth": {
+     "name": "Teeth",
+     "color": "#ffffff"
+    },
+    "spine": {
+     "name": "Spine",
+     "color": "#ecd9b8"
+    },
+    "ribs": {
+     "name": "Ribs and breastbone",
+     "color": "#e6d6c4"
+    },
+    "arm": {
+     "name": "Shoulder and arm",
+     "color": "#efe0c6"
+    },
+    "hand": {
+     "name": "Hand",
+     "color": "#e9d3b6"
+    },
+    "leg": {
+     "name": "Hip and leg",
+     "color": "#efe0c6"
+    },
+    "foot": {
+     "name": "Foot",
+     "color": "#e9d3b6"
+    },
+    "cartilage": {
+     "name": "Cartilage and discs",
+     "color": "#a9cfd6"
+    }
+   },
+   "credit": "“BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International”. Converted, simplified and recoloured. The ear bones, knee cushions and pubic disc were drawn by us; the wisdom teeth are resized copies of the second molars"
+  },
+  {
+   "id": "organs",
+   "bytes": 6870199,
+   "name": "Organs",
+   "opacity": 0,
+   "later": true,
+   "one": "organ",
+   "moves": {
+    "heart": 1,
+    "lungs": 2
+   },
+   "groups": {
+    "heart": {
+     "name": "Heart",
+     "color": "#b2483f"
+    },
+    "lungs": {
+     "name": "Lungs and airways",
+     "color": "#d79a97"
+    },
+    "gut": {
+     "name": "Stomach and gut",
+     "color": "#cf9480"
+    },
+    "liver": {
+     "name": "Liver, pancreas and spleen",
+     "color": "#87402f"
+    },
+    "kidneys": {
+     "name": "Kidneys, bladder and below",
+     "color": "#8c3f3a"
+    },
+    "glands": {
+     "name": "Glands",
+     "color": "#d1a457"
+    },
+    "brain": {
+     "name": "Brain and eyes",
+     "color": "#d3a99e"
+    }
+   },
+   "credit": "“BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International”. Converted, smoothed, simplified and recoloured. The thyroid and the aortic valve are simple shapes drawn by us"
+  },
+  {
+   "id": "muscles",
+   "bytes": 16757632,
+   "by": "nerves",
+   "link": [
+    "Driven by",
+    "Drives",
+    "muscle",
+    "muscles"
+   ],
+   "name": "Muscles",
+   "opacity": 0.15,
+   "shade": 0.62,
+   "tones": {
+    "natural": [
+     "#a23b35",
+     "#ab473d",
+     "#8f332f",
+     "#9f3d3c",
+     "#b04f45",
+     "#973b35"
+    ],
+    "distinct": [
+     "#c4544a",
+     "#c98f45",
+     "#5f8fbf",
+     "#8f6cb5",
+     "#5fa06c",
+     "#bd6f97"
+    ]
+   },
+   "later": true,
+   "one": "muscle",
+   "groups": {
+    "face": {
+     "name": "Face",
+     "color": "#e58a7a"
+    },
+    "chew": {
+     "name": "Chewing",
+     "color": "#c9584f"
+    },
+    "neck": {
+     "name": "Neck",
+     "color": "#d06a56"
+    },
+    "shoulder": {
+     "name": "Shoulder and upper back",
+     "color": "#c45a4c"
+    },
+    "back": {
+     "name": "Deep back",
+     "color": "#a94a45"
+    },
+    "chest": {
+     "name": "Chest and breathing",
+     "color": "#d47561"
+    },
+    "belly": {
+     "name": "Belly wall",
+     "color": "#cf6b5e"
+    },
+    "arm": {
+     "name": "Upper arm",
+     "color": "#c9584f"
+    },
+    "forearm": {
+     "name": "Forearm",
+     "color": "#d8705c"
+    },
+    "hand": {
+     "name": "Hand",
+     "color": "#e08470"
+    },
+    "hip": {
+     "name": "Hip",
+     "color": "#b9504a"
+    },
+    "pelvis": {
+     "name": "Pelvic floor",
+     "color": "#d97b70"
+    },
+    "thigh": {
+     "name": "Thigh",
+     "color": "#c9584f"
+    },
+    "leg": {
+     "name": "Lower leg",
+     "color": "#d06a56"
+    },
+    "foot": {
+     "name": "Foot",
+     "color": "#e08470"
+    },
+    "tendon": {
+     "name": "Tendons and bands",
+     "color": "#e9e2d0"
+    }
+   },
+   "credit": "“BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International”. Converted, simplified and recoloured"
+  }
+ ],
+ "views": {
+  "Whole body": [
+   [
+    0,
+    0.82,
+    0.09
+   ],
+   1.76,
+   0.72
+  ],
+  "Head": [
+   [
+    0,
+    1.535,
+    0.1
+   ],
+   0.3,
+   0.26
+  ],
+  "Neck": [
+   [
+    0,
+    1.42,
+    0.09
+   ],
+   0.22,
+   0.22
+  ],
+  "Chest": [
+   [
+    0,
+    1.21,
+    0.09
+   ],
+   0.5,
+   0.44
+  ],
+  "Shoulder": [
+   [
+    -0.13,
+    1.32,
+    0.07
+   ],
+   0.28,
+   0.26
+  ],
+  "Arm": [
+   [
+    -0.2,
+    1.07,
+    0.08
+   ],
+   0.66,
+   0.3
+  ],
+  "Hand": [
+   [
+    -0.275,
+    0.755,
+    0.13
+   ],
+   0.25,
+   0.2
+  ],
+  "Low back": [
+   [
+    0,
+    1.02,
+    0.07
+   ],
+   0.34,
+   0.32
+  ],
+  "Pelvis": [
+   [
+    0,
+    0.88,
+    0.08
+   ],
+   0.32,
+   0.34
+  ],
+  "Knees": [
+   [
+    0,
+    0.4,
+    0.07
+   ],
+   0.32,
+   0.34
+  ],
+  "Feet": [
+   [
+    0,
+    0.04,
+    0.1
+   ],
+   0.24,
+   0.34
+  ]
+ },
+ "sources": {
+  "UL": [
+   "UAMS nerve tables: upper limb",
+   "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/nerve-tables/nerves-of-the-upper-limb/"
+  ],
+  "LL": [
+   "Texas Tech anatomy tables: lower limb",
+   "https://anatomy.ttuhscep.edu/anatomytables/nerves_lowerlimb.html"
+  ],
+  "HN": [
+   "UAMS nerve tables: head and neck",
+   "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/nerve-tables/nerves-of-the-head-and-neck/"
+  ],
+  "TH": [
+   "UAMS nerve tables: thorax",
+   "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/nerve-tables/nerves-of-the-thorax/"
+  ],
+  "CN": [
+   "StatPearls: cranial nerves",
+   "https://www.ncbi.nlm.nih.gov/books/NBK470353/"
+  ],
+  "LP": [
+   "StatPearls: lumbar plexus",
+   "https://www.ncbi.nlm.nih.gov/books/NBK545137/"
+  ],
+  "BP": [
+   "StatPearls: brachial plexus",
+   "https://www.ncbi.nlm.nih.gov/books/NBK531473/"
+  ],
+  "SY": [
+   "StatPearls: sympathetic nervous system",
+   "https://www.ncbi.nlm.nih.gov/books/NBK539845/"
+  ],
+  "NV": [
+   "StatPearls: nerve tissue",
+   "https://www.ncbi.nlm.nih.gov/books/NBK441977/"
+  ],
+  "NP": [
+   "StatPearls: neck spinal nerves",
+   "https://www.ncbi.nlm.nih.gov/books/NBK538136/"
+  ],
+  "RP": [
+   "Clinical Gate: radiculopathy (after Preston and Shapiro)",
+   "https://clinicalgate.com/2015/03/03/radiculopathy/"
+  ],
+  "PH": [
+   "StatPearls: phrenic nerve",
+   "https://www.ncbi.nlm.nih.gov/books/NBK513325/"
+  ],
+  "RH": [
+   "Physiopedia: spinal cord muscle innervation (after Harvey 2008)",
+   "https://www.physio-pedia.com/Spinal_Cord_Muscle_Innervation"
+  ],
+  "G8": [
+   "Gray’s Anatomy 1918, phrenic nerve",
+   "https://embryology.med.unsw.edu.au/embryology/index.php/File:Gray0806.jpg"
+  ],
+  "FA": [
+   "StatPearls: facial nerve",
+   "https://www.ncbi.nlm.nih.gov/books/NBK554569/"
+  ],
+  "G9": [
+   "Gray’s Anatomy 1918, facial nerve",
+   "https://embryology.med.unsw.edu.au/embryology/index.php/File:Gray0789.jpg"
+  ],
+  "OC": [
+   "StatPearls: occipital nerves",
+   "https://www.ncbi.nlm.nih.gov/books/NBK542213/"
+  ],
+  "SN": [
+   "StatPearls: splanchnic nerves (abdomen and pelvis)",
+   "https://www.ncbi.nlm.nih.gov/books/NBK560504/"
+  ],
+  "SB": [
+   "StatPearls: splanchnic nerve (back)",
+   "https://statpearls.com/point-of-care/29373"
+  ],
+  "GT": [
+   "Texas Tech: gluteal region",
+   "https://anatomy.ttuhscep.edu/schemes/gluteal_ans.html"
+  ],
+  "KS": [
+   "Kenhub: sacral plexus",
+   "https://www.kenhub.com/en/library/anatomy/sacral-plexus"
+  ],
+  "UL2": [
+   "UAMS nerve tables: lower limb",
+   "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/nerve-tables/nerves-of-the-lower-limb/"
+  ],
+  "PP": [
+   "Texas Tech anatomy tables: pelvis and perineum",
+   "https://anatomy.ttuhscep.edu/anatomytables/nerves_pelvis_perineum.html"
+  ],
+  "TA": [
+   "Texas Tech anatomy tables: all nerves",
+   "https://anatomy.ttuhscep.edu/anatomytables/nerves_alpha.html"
+  ],
+  "LT": [
+   "StatPearls: lumbosacral trunk",
+   "https://www.ncbi.nlm.nih.gov/books/NBK539878"
+  ],
+  "TN": [
+   "StatPearls: tibial nerve",
+   "https://statpearls.com/point-of-care/30175"
+  ],
+  "OS": [
+   "Study of human ear bones (PMC10908925)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10908925"
+  ],
+  "OT": [
+   "CT study of ear bones (PMC8941294)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8941294"
+  ],
+  "MT": [
+   "OpenStax Anatomy and Physiology: skeletal muscle",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle"
+  ],
+  "BO": [
+   "OpenStax Anatomy and Physiology: bone structure",
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+  ],
+  "DN": [
+   "StatPearls: alveolar nerves",
+   "https://www.ncbi.nlm.nih.gov/books/NBK546712/"
+  ],
+  "DL": [
+   "StatPearls: local anaesthesia in dentistry",
+   "https://www.ncbi.nlm.nih.gov/books/NBK580480/"
+  ],
+  "DP": [
+   "StatPearls: dental pulp",
+   "https://www.ncbi.nlm.nih.gov/books/NBK537112/"
+  ],
+  "DR": [
+   "Review of feeling inside teeth (PMC11000636)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11000636"
+  ],
+  "HT": [
+   "Texas Tech anatomy tables: head and neck nerves",
+   "https://anatomy.ttuhscep.edu/anatomytables/nerves_head_neck.html"
+  ],
+  "SV": [
+   "Review of the sinuvertebral nerve (PMC6624329)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6624329"
+  ],
+  "RS": [
+   "Radiopaedia: sinuvertebral nerve",
+   "https://radiopaedia.org/articles/sinuvertebral-nerve"
+  ],
+  "MU": [
+   "Texas Tech muscle tables: upper limb",
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ],
+  "ML": [
+   "Texas Tech muscle tables: lower limb",
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ],
+  "MH": [
+   "Texas Tech muscle tables: head and neck",
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ],
+  "SI": [
+   "StatPearls: nose and sinuses",
+   "https://www.ncbi.nlm.nih.gov/books/NBK513272/"
+  ],
+  "DM": [
+   "StatPearls: dermatomes",
+   "https://statpearls.com/sp/al/13/29335/"
+  ],
+  "RL": [
+   "Radiopaedia: lateral femoral cutaneous nerve",
+   "https://radiopaedia.org/articles/38862"
+  ],
+  "WL": [
+   "Wikipedia: lateral cutaneous nerve of thigh",
+   "https://en.wikipedia.org/wiki/Lateral_cutaneous_nerve_of_thigh"
+  ],
+  "AW": [
+   "StatPearls: abdominal wall",
+   "https://www.ncbi.nlm.nih.gov/books/NBK525975/"
+  ],
+  "MA": [
+   "Texas Tech muscle tables: all muscles",
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_alpha.html"
+  ]
+ }
+}

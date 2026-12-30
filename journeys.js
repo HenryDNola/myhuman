@@ -1,0 +1,80 @@
+// Guided journeys: each step opens a place in the body and says what happens there.
+// Places: part [system, key, side], organ (id in list.json), unit (close-up), follow (nerve), vessel (name), or a screen of its own.
+const part=(sys,key,side)=>({part:[sys,key,side]}),organ=(o,x)=>({organ:o,...x}),unit=(u,p)=>({unit:u,part:p}),follow=(k,side='l')=>({follow:k,side}),vessel=v=>({vessel:v});
+export const JOURNEYS=[
+ {id:'drop',name:'Ride a drop of blood',c:'#ffd6cf',pic:'heart',say:'Out of the heart, round the body and back, in about a minute.',steps:[
+  ['The right side of the heart',{type:'heart',open:true},'Used blood arrives dark, low in oxygen. It drops from the upper right room into the lower one. The blue dots show it.'],
+  ['Up to the lungs',{type:'lungs'},'One squeeze throws it into the lung artery. After birth, the lung arteries are the only arteries that carry dark blood.'],
+  ['Round the air sacs',unit('alveoli'),'The vessels split until they are one red cell wide, and wrap round tiny bags of air.'],
+  ['Oxygen slips in',unit('barrier'),'The wall between air and blood is thinner than a thousandth of a millimeter. Oxygen simply drifts across. Carbon dioxide drifts out.'],
+  ['Held by iron',unit('hemo'),'Inside the red cell, each hemoglobin holds up to four oxygens, one on each iron atom. That turns the blood bright red.'],
+  ['Out through the aorta',vessel('Ascending aorta'),'Back to the heart, left side this time, and out at full pressure.'],
+  ['Handing it over',{type:'micro',kind:'muscle',from:''},'In a muscle, the red cells go through one at a time and let the oxygen go.'],
+  ['And back',vessel('Inferior vena cava'),'Veins bring the dark blood home. At rest the round trip takes about a minute.']]},
+ {id:'lunch',name:'Swallow a sandwich',c:'#ffe49a',pic:'o-Stomach',say:'From first bite to the last drop of water.',steps:[
+  ['Crushed',part('skeleton','Lower first molar tooth','r'),'Enamel is the hardest stuff in the body. The big molars grind the bread, and spit starts on the starch.'],
+  ['Squeezed down',organ('Food pipe (oesophagus)'),'Rings of muscle close behind the food and push it along. It works even if you are upside down.'],
+  ['Churned',organ('Stomach'),'The stomach kneads it with acid and juice for a few hours, until it is a thin soup.'],
+  ['The acid pump',unit('parietal'),'These cells pump out acid strong enough to unfold proteins and kill most germs.'],
+  ['Bile and juice',organ('Duodenum'),'Bile breaks up the fat. Pancreas juice cuts up everything else and takes the sting out of the acid.'],
+  ['Millions of fingers',unit('villus'),'The lining of the small bowel is folded into fingers, so there is far more surface to soak food up.'],
+  ['The last gate',unit('brush'),'Sugar is let in together with sodium, one gate at a time, and passed on to the blood.'],
+  ['First stop: the liver',unit('hepato'),'Blood from the gut goes to the liver first. It stores the extra sugar and checks for poisons.'],
+  ['Water back',organ('Colon'),'What is left moves slowly through the colon, which takes most of the water back.']]},
+ {id:'toe',name:'Stub your toe',c:'#ffd0e6',pic:'u-nerve',say:'How a bump becomes an ouch.',steps:[
+  ['Bump',part('skeleton','Distal phalanx of first finger of foot','l'),'Bare nerve endings in the skin and round the bone notice the damage.'],
+  ['Up the leg',follow('Tibial nerve'),'The news runs up the tibial nerve behind the shin.'],
+  ['Into the thickest nerve',follow('Sciatic nerve'),'It joins the sciatic nerve, the thickest in the body, on its way to the lower back.'],
+  ['What a signal is',unit('pulse','trace'),'Each signal is a tiny wave of voltage. Gates in the skin of the nerve open one after another.'],
+  ['The first relay',unit('cord','pain'),'In the spinal cord it is handed to the next nerve cell, and crosses to the other side.'],
+  ['Hop across the gap',unit('synapse'),'Nerve cells do not touch. One spills a chemical, and the next one catches it.'],
+  ['Ouch',organ('Postcentral gyrus.r'),'Left toe, right side of the brain. Sharp pain gets here in well under a second. The slow, aching kind follows a moment later.']]},
+ {id:'breath',name:'Take one breath',c:'#cfe6ff',pic:'g-organs-lungs',say:'Half a liter of air, all the way in.',steps:[
+  ['The big pull',part('muscles','Diaphragm'),'The diaphragm flattens and pulls down. The lungs stretch, and air rushes in.'],
+  ['Down the windpipe',organ('Windpipe (trachea)'),'Stiff C-shaped rings keep it open. The soft gap at the back lets food pass behind it.'],
+  ['The sweepers',unit('cilia'),'Tiny hairs beat and carry dust back up on a layer of slime.'],
+  ['One hair, inside',unit('cilium'),'Each hair is a machine. Little motors walk along it and make it bend.'],
+  ['Twenty-odd forks later',organ('Upper lobe of lung.l'),'The pipes keep splitting, more than twenty times, down to air sacs.'],
+  ['The air sacs',unit('alveoli'),'Hundreds of millions of them. Spread out, they would cover a large room.'],
+  ['Across the wall',unit('barrier'),'Oxygen in, carbon dioxide out. The blood is through here in under a second.']]},
+ {id:'lift',name:'Lift a cup',c:'#cfeecb',pic:'g-muscles-arm',say:'From a thought to a moving arm.',steps:[
+  ['The idea',organ('Precentral gyrus.r'),'The order to move the left arm leaves from this strip on the right side of the brain.'],
+  ['One nerve cell',unit('neuron'),'A single nerve cell can reach from here all the way down the spinal cord.'],
+  ['Down the arm',follow('Musculocutaneous nerve'),'A second cell carries the order out of the neck and into the front of the upper arm.'],
+  ['The biceps',part('muscles','Biceps, long head','l'),'The biceps bends the elbow and turns the palm up.'],
+  ['Inside the muscle',unit('fiber'),'It is a bundle of bundles. Each nerve ending wakes its own set of fibers.'],
+  ['The pull',unit('sarco'),'Two sets of threads slide past each other. Millions of these, all at once, lift the cup.']]},
+ {id:'clean',name:'Wash the blood',c:'#ffdcb8',pic:'o-Kidney.l',say:'How the kidneys filter you, again and again.',steps:[
+  ['The kidney',organ('Kidney.l'),'The two kidneys get about a fifth of the blood the heart pumps.'],
+  ['One filter unit',unit('nephron'),'Each kidney has about a million of these.'],
+  ['The filter itself',unit('slit'),'Water, salt and sugar fit through. Blood cells and most proteins do not.'],
+  ['Kept, not lost',unit('nephron','pct'),'About 180 liters are filtered each day. Around 99% of the water is taken back.'],
+  ['The tank',organ('Bladder'),'What is left trickles down to the bladder.'],
+  ['A lining that stretches',unit('uro'),'It goes from many layers thick to a few as the bladder fills, and it never leaks.']]},
+ {id:'see',name:'See the light',c:'#e6dbff',pic:'o-Eyeball',say:'From a ray of light to a picture.',steps:[
+  ['In through the window',organ('Eyeball'),'The clear front does most of the bending. The lens fine-tunes it.'],
+  ['The screen at the back',unit('retina'),'Light has to pass through the wiring first to reach the cells that catch it.'],
+  ['Catching light',unit('rod'),'A rod is packed with stacked discs. One single speck of light is enough to set it off.'],
+  ['The cable',follow('Optic nerve (II)'),'About a million fibers carry the news out of the back of the eye.'],
+  ['The picture',organ('Occipital lobe.l'),'The picture is put together at the very back of the head.']]},
+ {id:'sugar',name:'The sugar switch',c:'#d3f1ea',pic:'o-Pancreas',say:'How the body keeps its fuel level.',steps:[
+  ['Sugar comes in',unit('brush'),'After a meal, sugar passes from the gut into the blood.'],
+  ['The pancreas notices',organ('Pancreas'),'Scattered through it are about a million tiny islands of hormone cells.'],
+  ['An island',unit('acinus'),'Most cells here make digestive juice. The islands make insulin and glucagon.'],
+  ['Letting insulin go',unit('beta'),'More sugar in the blood means more fuel in the cell. A gate shuts, calcium rushes in, and packets of insulin burst out.'],
+  ['The liver stores it',unit('hepato'),'Insulin tells the liver to pack sugar away. Between meals it hands it back.'],
+  ['Muscles take it',unit('fiber'),'Muscles open their doors to sugar too, and burn it or store it.']]},
+ {id:'deep',name:'All the way down',c:'#f1e4c8',pic:'u-dna',say:'From a thigh bone to the code of life. Each step is smaller.',steps:[
+  ['The longest bone',part('skeleton','Femur','l'),'The femur, about a quarter of your height.'],
+  ['Cut it open',{cut:['skeleton','Femur','l']},'A hard tube outside, a sponge at the ends, marrow in the middle.'],
+  ['Inside the hard part',unit('bone'),'Pillars of bone, each with its own little blood vessel.'],
+  ['What it is made of',unit('fibril'),'Ropes of collagen with plates of mineral between them. Tough and hard at once.'],
+  ['One cell',unit('cell'),'Living cells build it, sense it and take it apart.'],
+  ['The code',unit('dna'),'In the middle of the cell, about two meters of DNA are packed into a space far too small to see.']]},
+ {id:'beat',name:'What makes it beat',c:'#ffcfd8',pic:'o-Heart wall',say:'The heart keeps its own time.',steps:[
+  ['The pump',{type:'heart',open:true},'About 100,000 beats a day, without being told.'],
+  ['The spark',organ('Heart wall',{sel:'wire'}),'A small patch in the upper right wall fires about 70 times a minute at rest. The wiring carries it to the lower rooms.'],
+  ['What the spark is',unit('pulse','trace'),'The same trick as in a nerve: gates open, charge flows in, and the voltage flips.'],
+  ['Heart muscle',unit('muscle'),'The cells branch and join, so the whole wall acts as one.'],
+  ['Hand to hand',unit('disc'),'Where two cells meet, tiny tunnels let the spark straight through, and rivets hold them together.']]},
+];

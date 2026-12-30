@@ -1,0 +1,1253 @@
+{
+ "Costal cartilages of eighth to tenth ribs": {
+  "name": "Cartilage of eighth to tenth ribs",
+  "g": "cartilage",
+  "does": "Join each other and the seventh rib cartilage.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Vertebra T9": {
+  "name": "Vertebra T9",
+  "g": "spine",
+  "does": "One of the twelve chest vertebrae, each carrying a pair of ribs.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra T10": {
+  "name": "Vertebra T10",
+  "g": "spine",
+  "does": "One of the twelve chest vertebrae, each carrying a pair of ribs.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra T11": {
+  "name": "Vertebra T11",
+  "g": "spine",
+  "does": "One of the twelve chest vertebrae, each carrying a pair of ribs.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra T12": {
+  "name": "Vertebra T12",
+  "g": "spine",
+  "does": "One of the twelve chest vertebrae, each carrying a pair of ribs.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Intervertebral disc T1-T2": {
+  "name": "Disc T1–T2",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Atlas (C1)": {
+  "name": "Atlas (C1)",
+  "g": "spine",
+  "does": "The top vertebra. It carries the skull and lets you nod.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Axis (C2)": {
+  "name": "Axis (C2)",
+  "g": "spine",
+  "does": "Its upright peg lets the head turn side to side.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra C3": {
+  "name": "Vertebra C3",
+  "g": "spine",
+  "does": "One of the seven neck vertebrae.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra C4": {
+  "name": "Vertebra C4",
+  "g": "spine",
+  "does": "One of the seven neck vertebrae.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra C5": {
+  "name": "Vertebra C5",
+  "g": "spine",
+  "does": "One of the seven neck vertebrae.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra C6": {
+  "name": "Vertebra C6",
+  "g": "spine",
+  "does": "One of the seven neck vertebrae.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra C7": {
+  "name": "Vertebra C7",
+  "g": "spine",
+  "does": "One of the seven neck vertebrae.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra L1": {
+  "name": "Vertebra L1",
+  "g": "spine",
+  "does": "One of the five low back vertebrae, the largest and most heavily loaded.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra L2": {
+  "name": "Vertebra L2",
+  "g": "spine",
+  "does": "One of the five low back vertebrae, the largest and most heavily loaded.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra L3": {
+  "name": "Vertebra L3",
+  "g": "spine",
+  "does": "One of the five low back vertebrae, the largest and most heavily loaded.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra L4": {
+  "name": "Vertebra L4",
+  "g": "spine",
+  "does": "One of the five low back vertebrae, the largest and most heavily loaded.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra L5": {
+  "name": "Vertebra L5",
+  "g": "spine",
+  "does": "One of the five low back vertebrae, the largest and most heavily loaded.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Clavicle": {
+  "name": "Clavicle (collarbone)",
+  "g": "arm",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Scapula": {
+  "name": "Scapula (shoulder blade)",
+  "g": "arm",
+  "does": "",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Intervertebral disc T2-T3": {
+  "name": "Disc T2–T3",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc T3-T4": {
+  "name": "Disc T3–T4",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc T4-T5": {
+  "name": "Disc T4–T5",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc T5-T6": {
+  "name": "Disc T5–T6",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc T6-T7": {
+  "name": "Disc T6–T7",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc T7-T8": {
+  "name": "Disc T7–T8",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc T8-T9": {
+  "name": "Disc T8–T9",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc T9-T10": {
+  "name": "Disc T9–T10",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc T10-T11": {
+  "name": "Disc T10–T11",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc T11-T12": {
+  "name": "Disc T11–T12",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc T12-L1": {
+  "name": "Disc T12–L1",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc C3-C4": {
+  "name": "Disc C3–C4",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc C4-C5": {
+  "name": "Disc C4–C5",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc C5-C6": {
+  "name": "Disc C5–C6",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc C6-C7": {
+  "name": "Disc C6–C7",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc C7-T1": {
+  "name": "Disc C7–T1",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc L1-L2": {
+  "name": "Disc L1–L2",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc L2-L3": {
+  "name": "Disc L2–L3",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc L3-L4": {
+  "name": "Disc L3–L4",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc L4-L5": {
+  "name": "Disc L4–L5",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Intervertebral disc L5-S1": {
+  "name": "Disc L5–S1",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Sacrum": {
+  "name": "Sacrum",
+  "g": "spine",
+  "does": "Five vertebrae fused together, at the back of the pelvis.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Hip bone": {
+  "name": "Hip bone",
+  "g": "leg",
+  "does": "Three bones, the ilium, ischium and pubis, that fuse into one.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Middle phalanx of fifth finger of foot": {
+  "name": "Little toe, middle phalanx",
+  "g": "foot",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Humerus": {
+  "name": "Humerus (upper arm bone)",
+  "g": "arm",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Radius": {
+  "name": "Radius (forearm, thumb side)",
+  "g": "arm",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Ulna": {
+  "name": "Ulna (forearm, little finger side)",
+  "g": "arm",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Trapezoid bone": {
+  "name": "Trapezoid",
+  "g": "hand",
+  "does": "One of the eight wrist (carpal) bones.",
+  "kind": "short",
+  "srcs": []
+ },
+ "Middle phalanx of second finger of hand": {
+  "name": "Index finger, middle phalanx",
+  "g": "hand",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Middle phalanx of third finger of hand": {
+  "name": "Middle finger, middle phalanx",
+  "g": "hand",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Middle phalanx of fourth finger of hand": {
+  "name": "Ring finger, middle phalanx",
+  "g": "hand",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Middle phalanx of fifth finger of hand": {
+  "name": "Little finger, middle phalanx",
+  "g": "hand",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Distal phalanx of first finger of hand": {
+  "name": "Thumb, distal phalanx",
+  "g": "hand",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Distal phalanx of second finger of hand": {
+  "name": "Index finger, distal phalanx",
+  "g": "hand",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Distal phalanx of third finger of hand": {
+  "name": "Middle finger, distal phalanx",
+  "g": "hand",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Distal phalanx of fourth finger of hand": {
+  "name": "Ring finger, distal phalanx",
+  "g": "hand",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Distal phalanx of fifth finger of hand": {
+  "name": "Little finger, distal phalanx",
+  "g": "hand",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Scaphoid bone": {
+  "name": "Scaphoid",
+  "g": "hand",
+  "does": "One of the eight wrist (carpal) bones.",
+  "kind": "short",
+  "srcs": []
+ },
+ "Lunate bone": {
+  "name": "Lunate",
+  "g": "hand",
+  "does": "One of the eight wrist (carpal) bones.",
+  "kind": "short",
+  "srcs": []
+ },
+ "Triquetrum bone": {
+  "name": "Triquetrum",
+  "g": "hand",
+  "does": "One of the eight wrist (carpal) bones.",
+  "kind": "short",
+  "srcs": []
+ },
+ "Pisiform bone": {
+  "name": "Pisiform",
+  "g": "hand",
+  "does": "One of the eight wrist (carpal) bones.",
+  "kind": "short",
+  "srcs": []
+ },
+ "Trapezium bone": {
+  "name": "Trapezium",
+  "g": "hand",
+  "does": "One of the eight wrist (carpal) bones.",
+  "kind": "short",
+  "srcs": []
+ },
+ "Capitate bone": {
+  "name": "Capitate",
+  "g": "hand",
+  "does": "One of the eight wrist (carpal) bones.",
+  "kind": "short",
+  "srcs": []
+ },
+ "Hamate bone": {
+  "name": "Hamate",
+  "g": "hand",
+  "does": "One of the eight wrist (carpal) bones.",
+  "kind": "short",
+  "srcs": []
+ },
+ "Proximal phalanx of first finger of hand": {
+  "name": "Thumb, proximal phalanx",
+  "g": "hand",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Proximal phalanx of second finger of hand": {
+  "name": "Index finger, proximal phalanx",
+  "g": "hand",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Proximal phalanx of third finger of hand": {
+  "name": "Middle finger, proximal phalanx",
+  "g": "hand",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Proximal phalanx of fourth finger of hand": {
+  "name": "Ring finger, proximal phalanx",
+  "g": "hand",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Proximal phalanx of fifth finger of hand": {
+  "name": "Little finger, proximal phalanx",
+  "g": "hand",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "First metacarpal bone": {
+  "name": "First metacarpal",
+  "g": "hand",
+  "does": "Leads to the thumb.",
+  "kind": "long",
+  "srcs": []
+ },
+ "Second metacarpal bone": {
+  "name": "Second metacarpal",
+  "g": "hand",
+  "does": "Leads to the index finger.",
+  "kind": "long",
+  "srcs": []
+ },
+ "Third metacarpal bone": {
+  "name": "Third metacarpal",
+  "g": "hand",
+  "does": "Leads to the middle finger.",
+  "kind": "long",
+  "srcs": []
+ },
+ "Fourth metacarpal bone": {
+  "name": "Fourth metacarpal",
+  "g": "hand",
+  "does": "Leads to the ring finger.",
+  "kind": "long",
+  "srcs": []
+ },
+ "Fifth metacarpal bone": {
+  "name": "Fifth metacarpal",
+  "g": "hand",
+  "does": "Leads to the little finger.",
+  "kind": "long",
+  "srcs": []
+ },
+ "Femur": {
+  "name": "Femur (thigh bone)",
+  "g": "leg",
+  "does": "The longest bone in the body.",
+  "kind": "long",
+  "srcs": []
+ },
+ "Tibia": {
+  "name": "Tibia (shin bone)",
+  "g": "leg",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Fibula": {
+  "name": "Fibula (outer lower leg)",
+  "g": "leg",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Talus": {
+  "name": "Talus (ankle bone)",
+  "g": "foot",
+  "does": "",
+  "kind": "short",
+  "srcs": []
+ },
+ "Patella": {
+  "name": "Patella (kneecap)",
+  "g": "leg",
+  "does": "A sesamoid bone: it sits inside the tendon of the thigh muscles.",
+  "kind": "short",
+  "srcs": []
+ },
+ "Calcaneus": {
+  "name": "Calcaneus (heel bone)",
+  "g": "foot",
+  "does": "",
+  "kind": "short",
+  "srcs": []
+ },
+ "Navicular bone": {
+  "name": "Navicular",
+  "g": "foot",
+  "does": "One of the seven tarsal bones.",
+  "kind": "short",
+  "srcs": []
+ },
+ "First metatarsal bone": {
+  "name": "First metatarsal",
+  "g": "foot",
+  "does": "Leads to the big toe.",
+  "kind": "long",
+  "srcs": []
+ },
+ "Second metatarsal bone": {
+  "name": "Second metatarsal",
+  "g": "foot",
+  "does": "Leads to the second toe.",
+  "kind": "long",
+  "srcs": []
+ },
+ "Third metatarsal bone": {
+  "name": "Third metatarsal",
+  "g": "foot",
+  "does": "Leads to the third toe.",
+  "kind": "long",
+  "srcs": []
+ },
+ "Fourth metatarsal bone": {
+  "name": "Fourth metatarsal",
+  "g": "foot",
+  "does": "Leads to the fourth toe.",
+  "kind": "long",
+  "srcs": []
+ },
+ "Fifth metatarsal bone": {
+  "name": "Fifth metatarsal",
+  "g": "foot",
+  "does": "Leads to the little toe.",
+  "kind": "long",
+  "srcs": []
+ },
+ "Medial cuneiform bone": {
+  "name": "Medial cuneiform",
+  "g": "foot",
+  "does": "One of the seven tarsal bones.",
+  "kind": "short",
+  "srcs": []
+ },
+ "Intermediate cuneiform bone": {
+  "name": "Intermediate cuneiform",
+  "g": "foot",
+  "does": "One of the seven tarsal bones.",
+  "kind": "short",
+  "srcs": []
+ },
+ "Lateral cuneiform bone": {
+  "name": "Lateral cuneiform",
+  "g": "foot",
+  "does": "One of the seven tarsal bones.",
+  "kind": "short",
+  "srcs": []
+ },
+ "Cuboid bone": {
+  "name": "Cuboid",
+  "g": "foot",
+  "does": "One of the seven tarsal bones.",
+  "kind": "short",
+  "srcs": []
+ },
+ "Intervertebral disc C2-C3": {
+  "name": "Disc C2–C3",
+  "g": "cartilage",
+  "does": "A cushion between two vertebrae, with a tough ring around a soft centre.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Proximal phalanx of second finger of foot": {
+  "name": "Second toe, proximal phalanx",
+  "g": "foot",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Proximal phalanx of third finger of foot": {
+  "name": "Third toe, proximal phalanx",
+  "g": "foot",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Proximal phalanx of fourth finger of foot": {
+  "name": "Fourth toe, proximal phalanx",
+  "g": "foot",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Proximal phalanx of fifth finger of foot": {
+  "name": "Little toe, proximal phalanx",
+  "g": "foot",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Middle phalanx of second finger of foot": {
+  "name": "Second toe, middle phalanx",
+  "g": "foot",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Middle phalanx of third finger of foot": {
+  "name": "Third toe, middle phalanx",
+  "g": "foot",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Middle phalanx of fourth finger of foot": {
+  "name": "Fourth toe, middle phalanx",
+  "g": "foot",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Distal phalanx of first finger of foot": {
+  "name": "Big toe, distal phalanx",
+  "g": "foot",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Distal phalanx of second finger of foot": {
+  "name": "Second toe, distal phalanx",
+  "g": "foot",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Distal phalanx of third finger of foot": {
+  "name": "Third toe, distal phalanx",
+  "g": "foot",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Distal phalanx of fourth finger of foot": {
+  "name": "Fourth toe, distal phalanx",
+  "g": "foot",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Distal phalanx of fifth finger of foot": {
+  "name": "Little toe, distal phalanx",
+  "g": "foot",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Proximal phalanx of first finger of foot": {
+  "name": "Big toe, proximal phalanx",
+  "g": "foot",
+  "does": "",
+  "kind": "long",
+  "srcs": []
+ },
+ "Sesamoid bones of foot": {
+  "name": "Sesamoid bones of foot",
+  "g": "foot",
+  "does": "Two small bones under the ball of the foot.",
+  "kind": "short",
+  "srcs": []
+ },
+ "Frontal bone": {
+  "name": "Frontal bone",
+  "g": "skull",
+  "does": "",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Occipital bone": {
+  "name": "Occipital bone",
+  "g": "skull",
+  "does": "",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Sphenoid bone": {
+  "name": "Sphenoid bone",
+  "g": "skull",
+  "does": "",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Temporal bone": {
+  "name": "Temporal bone",
+  "g": "skull",
+  "does": "",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Ethmoid bone": {
+  "name": "Ethmoid bone",
+  "g": "skull",
+  "does": "",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Mandible": {
+  "name": "Mandible (lower jaw)",
+  "g": "skull",
+  "does": "",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Hyoid bone": {
+  "name": "Hyoid bone",
+  "g": "skull",
+  "does": "Sits in the neck, attached by muscles and ligaments and not by a joint to another bone.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Parietal bone": {
+  "name": "Parietal bone",
+  "g": "skull",
+  "does": "",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Zygomatic bone": {
+  "name": "Zygomatic bone (cheekbone)",
+  "g": "skull",
+  "does": "",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Lacrimal bone": {
+  "name": "Lacrimal bone",
+  "g": "skull",
+  "does": "",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Nasal bone": {
+  "name": "Nasal bone",
+  "g": "skull",
+  "does": "",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Maxilla": {
+  "name": "Maxilla (upper jaw)",
+  "g": "skull",
+  "does": "",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Palatine bone": {
+  "name": "Palatine bone",
+  "g": "skull",
+  "does": "",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Inferior nasal concha bone": {
+  "name": "Inferior nasal concha",
+  "g": "skull",
+  "does": "A scroll-shaped bone inside the nose.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Upper lateral incisor": {
+  "name": "Upper lateral incisor",
+  "g": "teeth",
+  "does": "Cuts food. Its nerve enters through one root.",
+  "kind": "tooth",
+  "by": "Nerve of upper lateral incisor",
+  "srcs": []
+ },
+ "Upper medial incisor": {
+  "name": "Upper medial incisor",
+  "g": "teeth",
+  "does": "Cuts food. Its nerve enters through one root.",
+  "kind": "tooth",
+  "by": "Nerve of upper medial incisor",
+  "srcs": []
+ },
+ "Lower canine": {
+  "name": "Lower canine",
+  "g": "teeth",
+  "does": "Grips and tears food. Its nerve enters through one root.",
+  "kind": "tooth",
+  "by": "Nerve of lower canine",
+  "srcs": []
+ },
+ "Upper second premolar": {
+  "name": "Upper second premolar",
+  "g": "teeth",
+  "does": "Crushes food. Its nerve enters through two roots.",
+  "kind": "tooth",
+  "by": "Nerve of upper second premolar",
+  "srcs": []
+ },
+ "Upper first premolar": {
+  "name": "Upper first premolar",
+  "g": "teeth",
+  "does": "Crushes food. Its nerve enters through two roots.",
+  "kind": "tooth",
+  "by": "Nerve of upper first premolar",
+  "srcs": []
+ },
+ "Lower second premolar": {
+  "name": "Lower second premolar",
+  "g": "teeth",
+  "does": "Crushes food. Its nerve enters through one root.",
+  "kind": "tooth",
+  "by": "Nerve of lower second premolar",
+  "srcs": []
+ },
+ "Lower first premolar": {
+  "name": "Lower first premolar",
+  "g": "teeth",
+  "does": "Crushes food. Its nerve enters through one root.",
+  "kind": "tooth",
+  "by": "Nerve of lower first premolar",
+  "srcs": []
+ },
+ "Upper second molar tooth": {
+  "name": "Upper second molar",
+  "g": "teeth",
+  "does": "Grinds food. Its nerve enters through three roots.",
+  "kind": "tooth",
+  "by": "Nerve of upper second molar tooth",
+  "srcs": []
+ },
+ "Upper first molar tooth": {
+  "name": "Upper first molar",
+  "g": "teeth",
+  "does": "Grinds food. Its nerve enters through three roots.",
+  "kind": "tooth",
+  "by": "Nerve of upper first molar tooth",
+  "srcs": []
+ },
+ "Lower second molar tooth": {
+  "name": "Lower second molar",
+  "g": "teeth",
+  "does": "Grinds food. Its nerve enters through two roots.",
+  "kind": "tooth",
+  "by": "Nerve of lower second molar tooth",
+  "srcs": []
+ },
+ "Lower first molar tooth": {
+  "name": "Lower first molar",
+  "g": "teeth",
+  "does": "Grinds food. Its nerve enters through two roots.",
+  "kind": "tooth",
+  "by": "Nerve of lower first molar tooth",
+  "srcs": []
+ },
+ "Upper canine": {
+  "name": "Upper canine",
+  "g": "teeth",
+  "does": "Grips and tears food. Its nerve enters through one root.",
+  "kind": "tooth",
+  "by": "Nerve of upper canine",
+  "srcs": []
+ },
+ "Lower lateral incisor": {
+  "name": "Lower lateral incisor",
+  "g": "teeth",
+  "does": "Cuts food. Its nerve enters through one root.",
+  "kind": "tooth",
+  "by": "Nerve of lower lateral incisor",
+  "srcs": []
+ },
+ "Lower medial incisor": {
+  "name": "Lower medial incisor",
+  "g": "teeth",
+  "does": "Cuts food. Its nerve enters through one root.",
+  "kind": "tooth",
+  "by": "Nerve of lower medial incisor",
+  "srcs": []
+ },
+ "Nasal cartilages": {
+  "name": "Nasal cartilages",
+  "g": "cartilage",
+  "does": "Shape the tip and lower part of the nose.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Manubrium of sternum": {
+  "name": "Sternum, manubrium (top)",
+  "g": "ribs",
+  "does": "",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Body of sternum": {
+  "name": "Sternum, body (breastbone)",
+  "g": "ribs",
+  "does": "",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Xiphoid process": {
+  "name": "Sternum, xiphoid process (tip)",
+  "g": "ribs",
+  "does": "",
+  "kind": "flat",
+  "srcs": []
+ },
+ "First rib": {
+  "name": "First rib",
+  "g": "ribs",
+  "does": "A true rib: its own cartilage reaches the breastbone.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Costal cartilage of first rib": {
+  "name": "Cartilage of first rib",
+  "g": "cartilage",
+  "does": "Joins the rib towards the breastbone.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Second rib": {
+  "name": "Second rib",
+  "g": "ribs",
+  "does": "A true rib: its own cartilage reaches the breastbone.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Costal cartilage of second rib": {
+  "name": "Cartilage of second rib",
+  "g": "cartilage",
+  "does": "Joins the rib towards the breastbone.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Third rib": {
+  "name": "Third rib",
+  "g": "ribs",
+  "does": "A true rib: its own cartilage reaches the breastbone.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Costal cartilage of third rib": {
+  "name": "Cartilage of third rib",
+  "g": "cartilage",
+  "does": "Joins the rib towards the breastbone.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Fourth rib": {
+  "name": "Fourth rib",
+  "g": "ribs",
+  "does": "A true rib: its own cartilage reaches the breastbone.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Costal cartilage of fourth rib": {
+  "name": "Cartilage of fourth rib",
+  "g": "cartilage",
+  "does": "Joins the rib towards the breastbone.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Fifth rib": {
+  "name": "Fifth rib",
+  "g": "ribs",
+  "does": "A true rib: its own cartilage reaches the breastbone.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Costal cartilage of fifth rib": {
+  "name": "Cartilage of fifth rib",
+  "g": "cartilage",
+  "does": "Joins the rib towards the breastbone.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Sixth rib": {
+  "name": "Sixth rib",
+  "g": "ribs",
+  "does": "A true rib: its own cartilage reaches the breastbone.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Costal cartilage of sixth rib": {
+  "name": "Cartilage of sixth rib",
+  "g": "cartilage",
+  "does": "Joins the rib towards the breastbone.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Seventh rib": {
+  "name": "Seventh rib",
+  "g": "ribs",
+  "does": "A true rib: its own cartilage reaches the breastbone.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Costal cartilage of seventh rib": {
+  "name": "Cartilage of seventh rib",
+  "g": "cartilage",
+  "does": "Joins the rib towards the breastbone.",
+  "kind": "cart",
+  "srcs": []
+ },
+ "Eighth rib": {
+  "name": "Eighth rib",
+  "g": "ribs",
+  "does": "A false rib: its cartilage joins the one above.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Ninth rib": {
+  "name": "Ninth rib",
+  "g": "ribs",
+  "does": "A false rib: its cartilage joins the one above.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Tenth rib": {
+  "name": "Tenth rib",
+  "g": "ribs",
+  "does": "A false rib: its cartilage joins the one above.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Eleventh rib": {
+  "name": "Eleventh rib",
+  "g": "ribs",
+  "does": "A floating rib: its front end is free.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Twelfth rib": {
+  "name": "Twelfth rib",
+  "g": "ribs",
+  "does": "A floating rib: its front end is free.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra T1": {
+  "name": "Vertebra T1",
+  "g": "spine",
+  "does": "One of the twelve chest vertebrae, each carrying a pair of ribs.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra T2": {
+  "name": "Vertebra T2",
+  "g": "spine",
+  "does": "One of the twelve chest vertebrae, each carrying a pair of ribs.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra T3": {
+  "name": "Vertebra T3",
+  "g": "spine",
+  "does": "One of the twelve chest vertebrae, each carrying a pair of ribs.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra T4": {
+  "name": "Vertebra T4",
+  "g": "spine",
+  "does": "One of the twelve chest vertebrae, each carrying a pair of ribs.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vomer": {
+  "name": "Vomer",
+  "g": "skull",
+  "does": "Lower part of the wall between the nostrils.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra T5": {
+  "name": "Vertebra T5",
+  "g": "spine",
+  "does": "One of the twelve chest vertebrae, each carrying a pair of ribs.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra T6": {
+  "name": "Vertebra T6",
+  "g": "spine",
+  "does": "One of the twelve chest vertebrae, each carrying a pair of ribs.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra T7": {
+  "name": "Vertebra T7",
+  "g": "spine",
+  "does": "One of the twelve chest vertebrae, each carrying a pair of ribs.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Vertebra T8": {
+  "name": "Vertebra T8",
+  "g": "spine",
+  "does": "One of the twelve chest vertebrae, each carrying a pair of ribs.",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Upper third molar tooth": {
+  "name": "Upper third molar",
+  "g": "teeth",
+  "does": "A wisdom tooth. Many people have fewer than four, or none. Its nerve enters through three roots.",
+  "kind": "tooth",
+  "ours": 2,
+  "by": "Nerve of upper third molar tooth",
+  "srcs": []
+ },
+ "Lower third molar tooth": {
+  "name": "Lower third molar",
+  "g": "teeth",
+  "does": "A wisdom tooth. Many people have fewer than four, or none. Its nerve enters through two roots.",
+  "kind": "tooth",
+  "ours": 2,
+  "by": "Nerve of lower third molar tooth",
+  "srcs": []
+ },
+ "Coccyx": {
+  "name": "Coccyx (tailbone)",
+  "g": "spine",
+  "does": "",
+  "kind": "flat",
+  "srcs": []
+ },
+ "Malleus": {
+  "name": "Malleus (hammer)",
+  "g": "skull",
+  "does": "First of the three ear bones. Attached to the eardrum.",
+  "kind": "short",
+  "ours": 1,
+  "srcs": [
+   "OS",
+   "OT"
+  ]
+ },
+ "Incus": {
+  "name": "Incus (anvil)",
+  "g": "skull",
+  "does": "The middle ear bone.",
+  "kind": "short",
+  "ours": 1,
+  "srcs": [
+   "OS",
+   "OT"
+  ]
+ },
+ "Stapes": {
+  "name": "Stapes (stirrup)",
+  "g": "skull",
+  "does": "The smallest bone in the body. It rocks in the window of the inner ear.",
+  "kind": "short",
+  "ours": 1,
+  "srcs": [
+   "OS",
+   "OT"
+  ]
+ },
+ "Medial meniscus": {
+  "name": "Medial meniscus",
+  "g": "cartilage",
+  "does": "A C-shaped cushion in the inner knee.",
+  "kind": "cart",
+  "ours": 1,
+  "srcs": []
+ },
+ "Lateral meniscus": {
+  "name": "Lateral meniscus",
+  "g": "cartilage",
+  "does": "A C-shaped cushion in the outer knee.",
+  "kind": "cart",
+  "ours": 1,
+  "srcs": []
+ },
+ "Interpubic disc": {
+  "name": "Interpubic disc",
+  "g": "cartilage",
+  "does": "Joins the two hip bones at the front.",
+  "kind": "cart",
+  "ours": 1,
+  "srcs": []
+ }
+}

@@ -1,0 +1,792 @@
+{
+ "long": {
+  "label": "Long bone",
+  "src": "BO",
+  "rooms": [
+   [
+    "Periosteum",
+    "The outer skin of the bone, with vessels and nerves."
+   ],
+   [
+    "Compact bone",
+    "The dense outer wall.",
+    [
+     [
+      "Osteons",
+      "Tiny columns around a central canal."
+     ],
+     [
+      "Minerals",
+      "Hydroxyapatite: crystals of calcium and phosphate that make bone hard."
+     ],
+     [
+      "Collagen",
+      "Fibres that give bone some flex."
+     ]
+    ]
+   ],
+   [
+    "Spongy bone",
+    "A lattice of struts at the ends.",
+    [
+     [
+      "Trabeculae",
+      "Struts lined up with the load."
+     ],
+     [
+      "Red marrow",
+      "Makes blood cells. Will use iron, B12 and folate."
+     ]
+    ]
+   ],
+   [
+    "Marrow cavity",
+    "The hollow middle of the shaft.",
+    [
+     [
+      "Yellow marrow",
+      "Mostly fat, a store of energy."
+     ],
+     [
+      "Endosteum",
+      "The thin inner lining."
+     ]
+    ]
+   ],
+   [
+    "Bone cells",
+    "The living crew.",
+    [
+     [
+      "Osteogenic cells",
+      "Stem cells that turn into osteoblasts."
+     ],
+     [
+      "Osteoblasts",
+      "Build new bone."
+     ],
+     [
+      "Osteocytes",
+      "Live inside the bone and maintain it."
+     ],
+     [
+      "Osteoclasts",
+      "Break down old bone."
+     ]
+    ]
+   ],
+   [
+    "Blood vessels and nerves",
+    "Bring oxygen, nutrients and feeling, and carry new blood cells away."
+   ]
+  ],
+  "measures": [
+   [
+    "Calcium held",
+    "g"
+   ],
+   [
+    "Mineral density",
+    "g/cm²"
+   ],
+   [
+    "Oxygen used",
+    "ml/min"
+   ],
+   [
+    "Blood cells made",
+    "per day"
+   ]
+  ]
+ },
+ "flat": {
+  "label": "Flat or irregular bone",
+  "src": "BO",
+  "rooms": [
+   [
+    "Periosteum",
+    "The outer skin of the bone, with vessels and nerves."
+   ],
+   [
+    "Compact bone",
+    "The dense outer wall.",
+    [
+     [
+      "Osteons",
+      "Tiny columns around a central canal."
+     ],
+     [
+      "Minerals",
+      "Hydroxyapatite: crystals of calcium and phosphate that make bone hard."
+     ],
+     [
+      "Collagen",
+      "Fibres that give bone some flex."
+     ]
+    ]
+   ],
+   [
+    "Spongy bone",
+    "The lattice between the outer walls. In the skull it is called diploë.",
+    [
+     [
+      "Trabeculae",
+      "Struts lined up with the load."
+     ],
+     [
+      "Red marrow",
+      "Makes blood cells. Will use iron, B12 and folate."
+     ]
+    ]
+   ],
+   [
+    "Bone cells",
+    "The living crew.",
+    [
+     [
+      "Osteogenic cells",
+      "Stem cells that turn into osteoblasts."
+     ],
+     [
+      "Osteoblasts",
+      "Build new bone."
+     ],
+     [
+      "Osteocytes",
+      "Live inside the bone and maintain it."
+     ],
+     [
+      "Osteoclasts",
+      "Break down old bone."
+     ]
+    ]
+   ],
+   [
+    "Blood vessels and nerves",
+    "Bring oxygen, nutrients and feeling, and carry new blood cells away."
+   ]
+  ],
+  "measures": [
+   [
+    "Calcium held",
+    "g"
+   ],
+   [
+    "Mineral density",
+    "g/cm²"
+   ],
+   [
+    "Oxygen used",
+    "ml/min"
+   ],
+   [
+    "Blood cells made",
+    "per day"
+   ]
+  ]
+ },
+ "short": {
+  "label": "Short bone",
+  "src": "BO",
+  "rooms": [
+   [
+    "Periosteum",
+    "The outer skin of the bone, with vessels and nerves."
+   ],
+   [
+    "Compact bone",
+    "The dense outer wall.",
+    [
+     [
+      "Osteons",
+      "Tiny columns around a central canal."
+     ],
+     [
+      "Minerals",
+      "Hydroxyapatite: crystals of calcium and phosphate that make bone hard."
+     ],
+     [
+      "Collagen",
+      "Fibres that give bone some flex."
+     ]
+    ]
+   ],
+   [
+    "Spongy bone",
+    "Fills most of the inside.",
+    [
+     [
+      "Trabeculae",
+      "Struts lined up with the load."
+     ],
+     [
+      "Marrow",
+      "Fills the spaces."
+     ]
+    ]
+   ],
+   [
+    "Bone cells",
+    "The living crew.",
+    [
+     [
+      "Osteogenic cells",
+      "Stem cells that turn into osteoblasts."
+     ],
+     [
+      "Osteoblasts",
+      "Build new bone."
+     ],
+     [
+      "Osteocytes",
+      "Live inside the bone and maintain it."
+     ],
+     [
+      "Osteoclasts",
+      "Break down old bone."
+     ]
+    ]
+   ],
+   [
+    "Blood vessels and nerves",
+    "Bring oxygen, nutrients and feeling, and carry new blood cells away."
+   ]
+  ],
+  "measures": [
+   [
+    "Calcium held",
+    "g"
+   ],
+   [
+    "Mineral density",
+    "g/cm²"
+   ],
+   [
+    "Oxygen used",
+    "ml/min"
+   ],
+   [
+    "Blood cells made",
+    "per day"
+   ]
+  ]
+ },
+ "cart": {
+  "label": "Cartilage",
+  "src": null,
+  "rooms": [
+   [
+    "Matrix",
+    "The firm, springy material.",
+    [
+     [
+      "Collagen",
+      "Strength."
+     ],
+     [
+      "Water and proteoglycans",
+      "Cushioning."
+     ]
+    ]
+   ],
+   [
+    "Chondrocytes",
+    "The cells that maintain it."
+   ],
+   [
+    "Nutrient supply",
+    "Mostly soaks in from nearby, since cartilage has few or no vessels of its own."
+   ]
+  ],
+  "measures": [
+   [
+    "Water content",
+    "%"
+   ],
+   [
+    "Load carried",
+    "N"
+   ]
+  ]
+ },
+ "tooth": {
+  "label": "Tooth",
+  "src": null,
+  "rooms": [
+   [
+    "Enamel",
+    "The hardest substance in the body."
+   ],
+   [
+    "Dentine",
+    "The bulk of the tooth."
+   ],
+   [
+    "Pulp",
+    "Vessels and nerves in the middle."
+   ],
+   [
+    "Cementum",
+    "Anchors the root."
+   ]
+  ],
+  "measures": [
+   [
+    "Calcium held",
+    "g"
+   ]
+  ]
+ },
+ "nerve": {
+  "label": "Nerve",
+  "src": "NV",
+  "rooms": [
+   [
+    "Epineurium",
+    "The outer sleeve, around all the bundles and their vessels."
+   ],
+   [
+    "Fascicles",
+    "Bundles of fibres inside the nerve.",
+    [
+     [
+      "Perineurium",
+      "The wrapping around each bundle."
+     ],
+     [
+      "Endoneurium",
+      "The delicate wrapping around each fibre."
+     ]
+    ]
+   ],
+   [
+    "Nerve fibres",
+    "The wires themselves. Which kinds this nerve carries will go here.",
+    [
+     [
+      "Motor fibres",
+      "Tell muscles to contract."
+     ],
+     [
+      "Touch and position fibres",
+      "Large and fast."
+     ],
+     [
+      "Fast pain and cold fibres (A-delta)",
+      "Thin and lightly insulated."
+     ],
+     [
+      "Slow pain and heat fibres (C)",
+      "Thinnest, with no insulation."
+     ],
+     [
+      "Automatic fibres",
+      "Control vessels and sweat glands."
+     ]
+    ]
+   ],
+   [
+    "Insulation",
+    "Myelin, which makes signals travel faster.",
+    [
+     [
+      "Schwann cells",
+      "Make the myelin."
+     ],
+     [
+      "Nodes of Ranvier",
+      "Gaps the signal jumps between."
+     ]
+    ]
+   ],
+   [
+    "Electrical behaviour",
+    "How a signal starts and travels.",
+    [
+     [
+      "Resting voltage",
+      "The charge waiting across the membrane."
+     ],
+     [
+      "Sodium channels",
+      "Open to start the signal."
+     ],
+     [
+      "Potassium channels",
+      "Open to reset it."
+     ],
+     [
+      "Action potential",
+      "The pulse that travels along the fibre."
+     ]
+    ]
+   ],
+   [
+    "Blood supply",
+    "Tiny vessels that feed the nerve."
+   ]
+  ],
+  "measures": [
+   [
+    "Membrane voltage",
+    "mV"
+   ],
+   [
+    "Signal speed",
+    "m/s"
+   ],
+   [
+    "Signals per second",
+    "Hz"
+   ],
+   [
+    "Fibre count",
+    "fibres"
+   ],
+   [
+    "Oxygen used",
+    "ml/min"
+   ]
+  ]
+ },
+ "optic": {
+  "label": "Optic nerve (brain tissue)",
+  "src": null,
+  "rooms": [
+   [
+    "Outer coverings",
+    "The same linings that wrap the brain."
+   ],
+   [
+    "Nerve fibres",
+    "From the retina to the brain."
+   ],
+   [
+    "Insulation",
+    "Myelin made by oligodendrocytes, not Schwann cells."
+   ],
+   [
+    "Electrical behaviour",
+    "How a signal starts and travels."
+   ],
+   [
+    "Blood supply",
+    "Tiny vessels that feed the nerve."
+   ]
+  ],
+  "measures": [
+   [
+    "Membrane voltage",
+    "mV"
+   ],
+   [
+    "Signal speed",
+    "m/s"
+   ],
+   [
+    "Fibre count",
+    "fibres"
+   ]
+  ]
+ },
+ "ganglion": {
+  "label": "Ganglion",
+  "src": null,
+  "rooms": [
+   [
+    "Capsule",
+    "The outer covering."
+   ],
+   [
+    "Nerve cell bodies",
+    "The control centres of the nerve cells."
+   ],
+   [
+    "Support cells",
+    "Surround and feed each cell body."
+   ],
+   [
+    "Electrical behaviour",
+    "How signals pass through."
+   ],
+   [
+    "Blood supply",
+    "Tiny vessels."
+   ]
+  ],
+  "measures": [
+   [
+    "Membrane voltage",
+    "mV"
+   ],
+   [
+    "Cell count",
+    "cells"
+   ]
+  ]
+ },
+ "root": {
+  "label": "Nerve root",
+  "src": null,
+  "rooms": [
+   [
+    "Coverings",
+    "Thin linings shared with the spinal cord."
+   ],
+   [
+    "Nerve fibres",
+    "Bundled by level.",
+    [
+     [
+      "By spinal level",
+      "One entry for each level."
+     ]
+    ]
+   ],
+   [
+    "Insulation",
+    "Myelin."
+   ],
+   [
+    "Electrical behaviour",
+    "How a signal travels."
+   ],
+   [
+    "Blood supply",
+    "Tiny vessels."
+   ]
+  ],
+  "measures": [
+   [
+    "Membrane voltage",
+    "mV"
+   ],
+   [
+    "Signal speed",
+    "m/s"
+   ]
+  ]
+ },
+ "muscle": {
+  "label": "Muscle",
+  "src": "MT",
+  "rooms": [
+   [
+    "Epimysium",
+    "The outer sleeve around the whole muscle."
+   ],
+   [
+    "Fascicles",
+    "Bundles of muscle fibres.",
+    [
+     [
+      "Perimysium",
+      "The wrapping around each bundle."
+     ],
+     [
+      "Muscle fibres",
+      "Long cells that shorten.",
+      [
+       [
+        "Myofibrils",
+        "Threads packed inside each fibre."
+       ],
+       [
+        "Sarcomeres",
+        "The tiny units that slide and pull. They need calcium to start and ATP to let go."
+       ],
+       [
+        "Mitochondria",
+        "Turn oxygen and fuel into energy."
+       ],
+       [
+        "Myoglobin",
+        "Holds oxygen, using iron."
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "Nerve–muscle junctions",
+    "Where the nerve tells a fibre to contract."
+   ],
+   [
+    "Motor units",
+    "One nerve cell and all the fibres it drives."
+   ],
+   [
+    "Muscle spindles",
+    "Sense stretch and feed the reflexes."
+   ],
+   [
+    "Satellite cells",
+    "Repair damaged fibres."
+   ],
+   [
+    "Blood supply",
+    "Brings oxygen, glucose, calcium and iron."
+   ]
+  ],
+  "measures": [
+   [
+    "Force",
+    "N"
+   ],
+   [
+    "Length",
+    "mm"
+   ],
+   [
+    "Oxygen used",
+    "ml/min"
+   ],
+   [
+    "Glucose used",
+    "mg/min"
+   ],
+   [
+    "Signals arriving",
+    "Hz"
+   ]
+  ]
+ },
+ "tendon": {
+  "label": "Tendon or fibrous band",
+  "src": null,
+  "rooms": [
+   [
+    "Collagen fibres",
+    "Packed side by side to carry load."
+   ],
+   [
+    "Tendon cells",
+    "Keep the fibres in repair."
+   ],
+   [
+    "Tension sensors",
+    "Golgi tendon organs, near the muscle end."
+   ],
+   [
+    "Blood supply",
+    "Sparse, which is why tendons heal slowly."
+   ]
+  ],
+  "measures": [
+   [
+    "Load carried",
+    "N"
+   ],
+   [
+    "Stretch",
+    "%"
+   ]
+  ]
+ },
+ "cord": {
+  "label": "Spinal cord",
+  "src": null,
+  "rooms": [
+   [
+    "Coverings",
+    "Dura, arachnoid and pia."
+   ],
+   [
+    "Grey matter",
+    "Nerve cell bodies.",
+    [
+     [
+      "Front horns",
+      "Send movement signals out."
+     ],
+     [
+      "Back horns",
+      "Receive feeling."
+     ],
+     [
+      "Side horns",
+      "Run automatic functions."
+     ]
+    ]
+   ],
+   [
+    "White matter",
+    "Cables running up and down.",
+    [
+     [
+      "Rising tracts",
+      "Carry feeling to the brain."
+     ],
+     [
+      "Falling tracts",
+      "Carry commands from the brain."
+     ]
+    ]
+   ],
+   [
+    "Reflex loops",
+    "Fast reactions that do not wait for the brain."
+   ],
+   [
+    "Cerebrospinal fluid",
+    "The cushion around the cord."
+   ],
+   [
+    "Blood supply",
+    "Arteries along the front and back."
+   ]
+  ],
+  "measures": [
+   [
+    "Signals passing",
+    "Hz"
+   ],
+   [
+    "Oxygen used",
+    "ml/min"
+   ]
+  ]
+ },
+ "organ": {
+  "rooms": [
+   [
+    "Outer layer",
+    "The skin or capsule round the organ"
+   ],
+   [
+    "Working tissue",
+    "The cells that do the main job"
+   ],
+   [
+    "Lining",
+    "The inner surface, where there is a space inside"
+   ],
+   [
+    "Blood supply",
+    "Its own arteries, capillaries and veins. The vessels are already drawn in the Blood system"
+   ],
+   [
+    "Nerves",
+    "The nerves that speed it up or slow it down"
+   ],
+   [
+    "What passes through",
+    "Blood, air, food, bile or urine, and how much"
+   ]
+  ],
+  "measures": [
+   [
+    "Weight",
+    "g"
+   ],
+   [
+    "Blood flow",
+    "ml/min"
+   ],
+   [
+    "Oxygen used",
+    "ml/min"
+   ]
+  ]
+ }
+}
