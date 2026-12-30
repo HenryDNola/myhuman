@@ -87,7 +87,7 @@ export function builder(X){const{E,$,el,btn,ibtn,icon,seg,pressed,head,fold,card
 
  // the page behind the Skin button
  M.home=V=>{if(!K){V.append(el('p','The skin is still loading.','k'));M.load().then(()=>{if(cur().type==='home')fresh()}).catch(()=>{});return}
-  const b=ibtn('me',me?'Change my body':'Build your own body',()=>go({type:'me'}),'go wide');b.style.setProperty('--c','var(--red)');V.append(b);if(me)V.append(seg([['s','Standard body'],['m','Me']],M.on?'m':'s',k=>{M.wear(k==='m').then(()=>{if(cur().type==='home')fresh()})},'Whose body'));V.append(M.peel(),el('p','Tap the skin anywhere to see what lies under it.','k'))};
+  const b=ibtn('me',me?'Change my body':'Build your own body',()=>go({type:'me'}),'go wide');b.style.setProperty('--c','var(--red)');V.append(b);if(me)V.append(seg([['s','Standard body'],['m','Me']],M.on?'m':'s',k=>{M.wear(k==='m').then(()=>{if(cur().type==='home')fresh()})},'Whose body'));V.append(el('p','Tap the skin anywhere to see what lies under it.','k'))};
  // a small switch on top of the model, once there is a body to switch to
  M.chip=()=>{const c=$('who'),t=cur().type;c.hidden=!(t==='home'&&K);if(c.hidden)return;c.replaceChildren();if(!me){c.append(ibtn('me','Make it you',()=>go({type:'me'})));return}c.append(seg([['s','Standard'],['m','Me']],M.on?'m':'s',k=>{M.wear(k==='m').then(()=>{M.chip();if(cur().type==='home'&&X.tabs.tab==='skin')fresh()})},'Whose body'))};
  return M}
