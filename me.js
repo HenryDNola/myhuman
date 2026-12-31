@@ -3,7 +3,7 @@ import {Person,ORGAN,bloodVolume,bmi,skinArea} from './person.js';
 import {Skin,TONES,EYES,CLOTH,TOPS,BOTTOMS,toneAt} from './skin.js';
 import {STYLES,BEARDS,HAIRS} from './hair.js';
 import {BEND,upload} from './bend.js';
-import {Vector3} from 'three';
+import {Vector3} from './lib/three.module.min.js';
 const FACES=[[[0,0,1],{}],[[1,0,0],{lips:.2}],[[0,1,0],{}],[[.2,.1,.7],{noseLong:.55,noseBridge:.7,faceLong:.35,browTilt:-.3,jaw:-.25}],[[.1,.6,.3],{round:.7,eyeSize:.6,noseWide:-.35,lips:.3}],[[.7,.1,.2],{cheekbones:.8,jaw:.45,chinOut:.4,eyeTilt:.6,faceLong:.3}],[[.1,.1,.8],{square:.7,jaw:.6,brow:-.4,noseWide:.35,eyeSize:-.3}],[[.33,.33,.34],{heart:.7,eyeApart:.3,chinLong:-.3,lips:.55,noseTip:.45,eyeSize:.45}]];
 const START={f:{height:163,weight:66,cup:.5,hair:'wavy',tone:.38},m:{height:176,weight:79,cup:0,hair:'short',tone:.30}};
 const STDLOOK={sex:'m',age:22,tone:.30,under:0,hair:'short',hairLen:.3,hairColor:HAIRS[0],grey:0,beard:'none',brow:.55,eye:EYES[7],freckles:0,lips:'',top:'tee',bottom:'shorts',topColor:'#d9d6cf',bottomColor:'#24324f'};
@@ -89,5 +89,5 @@ export function builder(X){const{E,$,el,btn,ibtn,icon,seg,pressed,head,fold,card
  M.home=V=>{if(!K){V.append(el('p','The skin is still loading.','k'));M.load().then(()=>{if(cur().type==='home')fresh()}).catch(()=>{});return}
   const b=ibtn('me',me?'Change my body':'Build your own body',()=>go({type:'me'}),'go wide');b.style.setProperty('--c','var(--red)');V.append(b);if(me)V.append(seg([['s','Standard body'],['m','Me']],M.on?'m':'s',k=>{M.wear(k==='m').then(()=>{if(cur().type==='home')fresh()})},'Whose body'));V.append(el('p','Tap the skin anywhere to see what lies under it.','k'))};
  // a small switch on top of the model, once there is a body to switch to
- M.chip=()=>{const c=$('who'),t=cur().type;c.hidden=!(t==='home'&&K);if(c.hidden)return;c.replaceChildren();if(!me){c.append(ibtn('me','Make it you',()=>go({type:'me'})));return}c.append(seg([['s','Standard'],['m','Me']],M.on?'m':'s',k=>{M.wear(k==='m').then(()=>{M.chip();if(cur().type==='home'&&X.tabs.tab==='skin')fresh()})},'Whose body'))};
+ M.chip=()=>{const c=$('who'),t=cur().type;c.hidden=t!=='home';if(c.hidden)return;c.replaceChildren();if(!me){c.append(ibtn('me','Make it you',()=>go({type:'me'})));return}c.append(seg([['s','Standard'],['m','Me']],M.on?'m':'s',k=>{M.wear(k==='m').then(()=>{M.chip();if(cur().type==='home'&&X.tabs.tab==='skin')fresh()})},'Whose body'))};
  return M}

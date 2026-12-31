@@ -1,7 +1,7 @@
 // Cuts open any bone, tooth, gristle or muscle. Its outer shape is already in the page; this works out, on the spot,
 // how deep every point inside lies below the surface, and from that where hard bone, spongy bone, marrow, enamel or tendon would be.
 // The inside is therefore a typical inside, not a scan of this one bone.
-import * as THREE from 'three';
+import * as THREE from './lib/three.module.min.js';
 const rest=()=>new Promise(r=>setTimeout(r));
 const sm=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)},mix=(a,b,t)=>a+(b-a)*t;
 

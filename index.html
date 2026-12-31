@@ -19,7 +19,7 @@ button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#f
 /* toy blocks: they sit up, and go down when you press them */
 .go,.toy{border:0;font-weight:600;background:var(--c,var(--accent));color:var(--t,#fff);box-shadow:0 4px 0 color-mix(in srgb,var(--c,var(--accent)),#12082e 26%);margin-bottom:4px}.go:active,.toy:active{transform:translateY(3px);box-shadow:0 1px 0 color-mix(in srgb,var(--c,var(--accent)),#12082e 26%)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0s!important;transition:none!important}}
-#app{height:100dvh;display:grid;grid-template:minmax(0,1fr) auto auto auto/minmax(0,1fr)}
+#app{height:100vh;height:100dvh;display:grid;grid-template:minmax(0,1fr) auto auto auto/minmax(0,1fr)}
 /* the model, with only what helps you look around on top of it */
 #stage{position:relative;overflow:hidden;touch-action:none;background:#fff}#stage canvas{display:block;position:absolute;inset:0;cursor:grab;transition:opacity .16s,scale .16s}#stage canvas.dive{opacity:0;scale:1.5}#stage canvas.rise{opacity:0;scale:.66}
 .load{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;text-align:center;padding:24px;color:var(--soft);pointer-events:none;z-index:1}
@@ -39,7 +39,7 @@ button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#f
 #deeper{position:absolute;z-index:2;left:50%;bottom:16px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;max-width:calc(100% - 190px);font-size:14.5px;padding:8px 14px;text-align:left}#deeper:active{transform:translate(-50%,3px)}#deeper .ic{width:19px;height:19px}
 /* the panel */
 #grip{display:grid;place-items:center;width:100%;min-height:24px;padding:0;border:0;border-top:1.5px solid var(--line);border-radius:22px 22px 0 0;background:var(--panel);touch-action:none;cursor:ns-resize;position:relative;z-index:1}#grip i{width:46px;height:5px;border-radius:3px;background:#cfc9da}
-#panel{background:var(--panel);padding:0 16px 18px;height:41dvh;overflow:auto;overscroll-behavior:contain}#panel.shut{padding-block:0;overflow:hidden}
+#panel{background:var(--panel);padding:0 16px 18px;height:41vh;height:41dvh;overflow:auto;overscroll-behavior:contain}#panel.shut{padding-block:0;overflow:hidden}
 #app.full #stage{height:0}#app.full{grid-template-rows:0 0 minmax(0,1fr) auto}#app.full #grip{visibility:hidden}#app.full #panel{height:auto!important;padding-top:max(16px,env(safe-area-inset-top))}
 #tabs{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--line);background:#fff;padding:4px 6px env(safe-area-inset-bottom);z-index:2}#tabs button{border:0;background:none;border-radius:16px;display:grid;justify-items:center;gap:1px;align-content:center;min-height:56px;padding:4px 0;font-size:12.5px;font-weight:450;color:var(--soft)}#tabs .ic{width:27px;height:27px}#tabs button[aria-current=page]{color:var(--ink);font-weight:650}#tabs button[aria-current=page] .ic{color:var(--red)}
 /* see-through sliders, one for each system */
@@ -48,6 +48,7 @@ button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#f
 .bar button::after{content:"";position:absolute;top:12px;bottom:12px;width:4px;border-radius:2px;left:clamp(6px,calc(var(--v,0)*100% - 10px),calc(100% - 10px));background:var(--ink);opacity:.34;z-index:0}.bar button>*{position:relative;z-index:1}.bar .ic{width:23px;height:23px;color:color-mix(in srgb,var(--c),var(--ink) 48%)}.bar small{margin-left:auto;font-size:13px;font-weight:400;font-variant-numeric:tabular-nums;padding-right:3px}
 .bar.off .ic{opacity:.55}.bar.off button{color:var(--soft)}.bar.sel button{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);font-weight:650;color:var(--ink)}.bar.sel .ic{opacity:1}
 .bar input{position:absolute;inset:0;width:100%;margin:0;opacity:0;pointer-events:none}.bar:has(input:focus-visible) button{outline:3px solid var(--accent);outline-offset:2px}
+@supports not (color:color-mix(in srgb,red,red)){.bar button{background:linear-gradient(90deg,var(--c) calc(var(--v,0)*100%),var(--soft-bg) 0)}.bar .ic{color:var(--ink)}}
 .tip{order:8;grid-column:1/-1;margin:0;font-size:13.5px;color:var(--soft);text-align:center}.fadebox{border:0;background:var(--soft-bg);border-radius:16px;padding:0 10px}.fadebox .bar button{background-color:#fff}.fadebox summary{font-size:15px}
 .fine{order:9;grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;min-height:36px;font-size:13.5px;color:var(--soft)}.fine input{accent-color:var(--ink);width:100%}
 input[type=range]{cursor:pointer}
@@ -145,8 +146,9 @@ details{border-top:1.5px solid var(--line)}details details{border:0}details>p,de
 <p>The heart squeezes, twists and fills in step with the pressure, but its valve flaps do not swing yet. The amount each organ gets at rest is a usual textbook share. Tap any organ to lift it out and cut it open.</p><p>Not in yet: lymph vessels, the vessels of single teeth, changes with exercise or illness, and nutrients being used up.</p>
 <p>No clinician has reviewed this. It is for learning, not for diagnosis or treatment.</p>
 </template>
+<!-- kept for phones that still hold older copies of the other files -->
 <script type="importmap">{"imports":{"three":"./lib/three.module.min.js","three/addons/":"./lib/addons/"}}</script>
 <script>const TOTAL=15249704</script>
-<script type="module">import('./app.js').then(m=>m.start(TOTAL)).catch(e=>{console.error(e);const l=document.getElementById('load');if(l)l.textContent='The 3D body could not load. Check your connection and reopen the app.'})</script>
+<script type="module">import('./app.js').then(m=>m.start(TOTAL)).catch(e=>{console.error(e);const l=document.getElementById('load');if(!l)return;const t=document.createElement('p'),w=document.createElement('small');t.textContent=/webgl|context/i.test(e.message)?'This browser has 3D turned off, so the body cannot be drawn. On an iPhone, Lockdown Mode does this.':'The 3D body could not load. Check your connection and open it again.';w.textContent='What went wrong: '+String(e.message||e).slice(0,140);l.replaceChildren(t,w)})</script>
 <script>if('serviceWorker' in navigator)addEventListener('load',()=>{const had=!!navigator.serviceWorker.controller;let once=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!once&&performance.now()<20000){once=true;location.reload()}});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{})})</script>
 </body></html>

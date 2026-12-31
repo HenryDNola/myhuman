@@ -2,7 +2,7 @@
 // Level (the usual way): a swipe does one thing at a time. Sideways spins round an upright line through what you are
 // looking at, up and down tilts, and the tilt stops before you lose which way is up.
 // Free: any direction, all the way round, and two fingers can twist the picture.
-import * as THREE from 'three';
+import * as THREE from './lib/three.module.min.js';
 import {ic} from './icons.js';
 const V=()=>new THREE.Vector3(),UP=new THREE.Vector3(0,1,0),clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
 const Q=new THREE.Quaternion(),A=V(),B=V(),C=V();

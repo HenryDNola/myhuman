@@ -1,9 +1,9 @@
 // The route map of the nerves, and the light that runs along it.
 // Routes: a centre line through every nerve, joined where nerves really join. It can find the way between any two points.
 // Glow: draws chosen stretches as light that shines through bone and muscle. Several can glow at once, each in its own colour.
-import * as THREE from 'three';
+import * as THREE from './lib/three.module.min.js';
 
-const inflate=async b64=>{const b=Uint8Array.from(atob(b64),c=>c.charCodeAt(0));return new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer())};
+import {inflate} from './unzip.js';
 const add=(b,n,bytes,out)=>{let v=0;const m=bytes===4?4294967296:1<<(8*bytes);for(let i=0;i<n;i++){let x=0;for(let k=bytes-1;k>=0;k--)x=x*256+b[k*n+i];v=(v+x)%m;out[i]=v}return out};
 
 export class Routes{

@@ -1,6 +1,6 @@
 // The capillaries: a tiny block of tissue at true size, with single red cells squeezing through at true speed.
 // A body has billions of these, so this is one typical block for the kind of tissue you came from, not a map of a real spot.
-import * as THREE from 'three';
+import * as THREE from './lib/three.module.min.js';
 import {Turn} from './turn.js';
 const U=.001; // one unit here is a millimetre; sizes below are in thousandths of a millimetre (microns)
 export const TISSUE={muscle:{name:'muscle',about:'Capillaries run alongside the muscle fibres. Red cells pass one at a time and hand over oxygen on the way.',speed:.5},lung:{name:'lung',about:'Capillaries wrap round the tiny air sacs. Here dark blood picks up oxygen and turns bright red.',speed:.9},other:{name:'tissue',about:'Capillaries form a fine mesh between the cells. Red cells pass one at a time and hand over oxygen on the way.',speed:.6}};

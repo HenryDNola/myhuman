@@ -1,5 +1,5 @@
 // Hair, one lock at a time. Every lock starts at a real spot on the scalp, is combed, bends down under its own weight and rests on the head, neck and shoulders.
-import * as THREE from 'three';
+import * as THREE from './lib/three.module.min.js';
 const V=(x=0,y=0,z=0)=>new THREE.Vector3(x,y,z),ss=(a,b,x)=>{const k=Math.min(1,Math.max(0,(x-a)/(b-a)));return k*k*(3-2*k)},mix=(a,b,t)=>a+(b-a)*t;
 const rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
 export const STYLES=[['bald','Bald'],['buzz','Buzz cut'],['short','Short'],['side','Side part'],['crop','Textured'],['curl','Short curls'],['afro','Afro'],['pixie','Pixie'],['bob','Bob'],['wavybob','Wavy bob'],['long','Long'],['wavy','Long waves'],['curly','Long curls'],['pony','Ponytail'],['bun','Bun'],['locs','Locs']];

@@ -1,9 +1,9 @@
 // Blood: draws every vessel as a smooth round tube, moves the blood inside at its worked-out speed, and answers questions about any point of the net.
 // Pressure and speed come from the file (one heartbeat, worked out for the whole net); nothing here is made up on the spot.
-import * as THREE from 'three';
+import * as THREE from './lib/three.module.min.js';
 import {GLSL} from './bend.js';
 
-const inflate=async b64=>{const b=Uint8Array.from(atob(b64),c=>c.charCodeAt(0));return new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer())};
+import {inflate} from './unzip.js';
 const un=(b,n,by,signed,delta=true)=>{const o=new Float64Array(n),m=2**(8*by);let v=0;for(let i=0;i<n;i++){let x=0;for(let k=by-1;k>=0;k--)x=x*256+b[k*n+i];if(delta){v=(v+x)%m;x=v}o[i]=signed&&x>=m/2?x-m:x}return o};
 const TW=512;
 
@@ -23,7 +23,7 @@ export function pump(t,T){const s=(t/T*.8333);const eject=ramp(s,-.02,.29)-0,fil
 
 export class Blood{
  constructor(R,shade){Object.assign(this,{R,shade,opacity:0,detail:.36,mode:0,rate:1,playing:true,time:0,ready:false,lit:null,parts:[]})}
- async load(o,live){const n=o.n,ks=['x','y','z','par','r','v','q','g','p','a','tau','k','lab','wp','wv','wx'],b=await Promise.all(ks.map(k=>inflate(o[k]))),B=Object.fromEntries(ks.map((k,i)=>[k,b[i]]));
+ async load(o,live){const n=o.n,ks=['x','y','z','par','r','v','q','g','p','a','tau','k','lab','wp','wv','wx'],b=[];for(const k of ks){b.push(await inflate(o[k]));o[k]=null}const B=Object.fromEntries(ks.map((k,i)=>[k,b[i]]));
   this.o=o;this.n=n;this.T=o.beat;this.G=o.groups;this.NT=o.steps;const ex=(a,lo,hi)=>Float32Array.from(a,x=>lo*Math.exp(x/4095*Math.log(hi/lo)));
   const[x,y,z]=['x','y','z'].map((k,i)=>un(B[k],n,2).map(v=>o.min[i]+v/65535*o.span));this.pos=new Float32Array(n*3);for(let i=0;i<n;i++){this.pos[i*3]=x[i];this.pos[i*3+1]=y[i];this.pos[i*3+2]=z[i]}
   this.par=Uint32Array.from(un(B.par,n,4));this.r=ex(un(B.r,n,2),.02,20).map(v=>v/1000);this.v=ex(un(B.v,n,2),1e-4,1);this.q=ex(un(B.q,n,2),1e-3,7000);this.g=Uint16Array.from(un(B.g,n,2));this.pm=Float32Array.from(un(B.p,n,1),v=>v/2);this.amp=Float32Array.from(un(B.a,n,1),v=>v/255);this.tau=Float32Array.from(un(B.tau,n,2),v=>v/1e4);this.k=Uint8Array.from(un(B.k,n,1));this.lab=Uint16Array.from(un(B.lab,n,2));

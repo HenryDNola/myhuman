@@ -1,5 +1,5 @@
 // The stretch map on the graphics chip: one small 3D picture that every bone, nerve, muscle, vessel and organ reads to know how far to move.
-import * as THREE from 'three';
+import * as THREE from './lib/three.module.min.js';
 const none=new THREE.Data3DTexture(new Uint16Array(4),1,1,1);none.type=THREE.HalfFloatType;none.format=THREE.RGBAFormat;none.needsUpdate=true;
 export const BEND={uW:{value:none},uWl:{value:new THREE.Vector3()},uWs:{value:new THREE.Vector3(1,1,1)},uWh:{value:new THREE.Vector3()},uWk:{value:0}};
 export const GLSL=`uniform highp sampler3D uW;uniform vec3 uWl,uWs,uWh;uniform float uWk;vec3 bend(vec3 p){if(uWk<.0005)return p;return p+uWk*texture(uW,((p-uWl)*uWs+uWh).zyx).xyz;}\n`;

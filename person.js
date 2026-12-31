@@ -1,7 +1,9 @@
 // One person: turns height, weight, build and face into a skin, and into a stretch map that carries everything inside along.
 // No drawing here. The skin and its shape changes come from content/person.json (MakeHuman, CC0), laid over the body scan our bones came from.
-const raw=async s=>{const b=Uint8Array.from(atob(s),c=>c.charCodeAt(0));return new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer())};
+import {inflate as raw} from './unzip.js';
 const i16=async(s,ch=1)=>{const b=await raw(s),n=b.length/2,m=n/ch,o=new Int16Array(n);for(let k=0;k<ch;k++){let v=0;for(let i=0;i<m;i++){const at=k*m+i;v=(v+b[at]+(b[n+at]<<8))&65535;o[i*ch+k]=v<<16>>16}}return o};
+// one after another, not all at once, and no in-between lists: phones have little memory to spare
+const map=(T,a,f)=>{const o=new T(a.length);for(let i=0;i<a.length;i++)o[i]=f?f(a[i]):a[i];return o},each=async(l,f)=>{const o=[];for(let i=0;i<l.length;i++){o.push(await f(l[i],i));if(i%12===11)await new Promise(r=>setTimeout(r))}return o};
 const u16=async(s,ch)=>new Uint16Array((await i16(s,ch)).buffer);
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),MU=['min','average','max'];
 const three=x=>[x<.5?1-2*x:0,x<.5?2*x:2-2*x,x<.5?0:2*x-1]; // past 1 it carries on in a straight line
@@ -17,14 +19,14 @@ export const bmi=(W,H)=>W/H/H;
 export const skinArea=(W,H)=>Math.sqrt(H*100*W/3600);
 
 export class Person{
- async load(o){this.o=o;const N=this.nv=o.nv,st=o.step,big=async s=>Float32Array.from(await i16(s,3),x=>x*st),few=async a=>a?{i:await u16(a[1],1),d:await i16(a[2],3)}:null;this.nb=o.nb;
-  const[base,std,keep,quads,lash]=await Promise.all([big(o.base),big(o.std),big(o.keep),u16(o.quads,4),u16(o.lashq,4)]);for(let i=1;i<std.length;i+=3)std[i]+=.8;Object.assign(this,{base,std,keep,quads,lash});
-  this.whole=new Map();await Promise.all(o.whole.map(async(a,k)=>this.whole.set(o.names[k],await few(a))));this.tall=await Promise.all(o.tall.map(s=>i16(s,3)));this.tallRow=new Map(o.tallNames.map((n,i)=>[n,o.tallMix[i]]));
-  this.slide={};await Promise.all(Object.entries(o.slide).map(async([k,v])=>{this.slide[k]=await Promise.all(v.map(few))}));
-  const spots=async a=>({t:await u16(a[1],1),uv:await raw(a[2]),d:a[3]?await i16(a[3],2):null});[this.scalpAt,this.beardAt,this.browAt]=await Promise.all([o.scalp,o.beard,o.brow].map(spots));[this.blink,this.grin]=await Promise.all([o.blink,o.grin].map(few));this.lashAt=await u16(o.lashes[1],6);
-  this.marks={};await Promise.all(Object.entries(o.marks).map(async([k,s])=>{this.marks[k]=await raw(s)}));
-  const m=o.map,M=this.map={...m};M.told=Int32Array.from(await u16(m.told,1));(await raw(m.toldHi)).forEach((x,i)=>M.told[i]|=x<<16);M.free=Int32Array.from(await u16(m.free,1));(await raw(m.freeHi)).forEach((x,i)=>M.free[i]|=x<<16);M.near=await u16(m.near,m.kn);M.w=Float32Array.from(await i16(m.w,m.kn),x=>x/8192);const tag=await raw(m.tag),sh=await raw(m.share);
-  const[X,Y,Z]=m.dim,n=X*Y*Z;M.n=n;this.u=new Float32Array(n*3);this.q=new Float32Array(n);M.tag=tag;M.share=Float32Array.from(sh,x=>x/255);M.sx=Y*Z;M.sy=Z;
+ async load(o){this.o=o;const N=this.nv=o.nv,st=o.step,big=async s=>map(Float32Array,await i16(s,3),x=>x*st),few=async a=>a?{i:await u16(a[1],1),d:await i16(a[2],3)}:null;this.nb=o.nb;
+  const[base,std,keep,quads,lash]=[await big(o.base),await big(o.std),await big(o.keep),await u16(o.quads,4),await u16(o.lashq,4)];for(let i=1;i<std.length;i+=3)std[i]+=.8;Object.assign(this,{base,std,keep,quads,lash});
+  this.whole=new Map();await each(o.whole,async(a,k)=>{this.whole.set(o.names[k],await few(a));o.whole[k]=null});this.tall=await each(o.tall,s=>i16(s,3));this.tallRow=new Map(o.tallNames.map((n,i)=>[n,o.tallMix[i]]));
+  this.slide={};await each(Object.entries(o.slide),async([k,v])=>{this.slide[k]=await each(v,few)});
+  const spots=async a=>({t:await u16(a[1],1),uv:await raw(a[2]),d:a[3]?await i16(a[3],2):null});[this.scalpAt,this.beardAt,this.browAt]=await each([o.scalp,o.beard,o.brow],spots);[this.blink,this.grin]=await each([o.blink,o.grin],few);this.lashAt=await u16(o.lashes[1],6);
+  this.marks={};await each(Object.entries(o.marks),async([k,s])=>{this.marks[k]=await raw(s)});
+  const m=o.map,M=this.map={...m};M.told=map(Int32Array,await u16(m.told,1));(await raw(m.toldHi)).forEach((x,i)=>M.told[i]|=x<<16);M.free=map(Int32Array,await u16(m.free,1));(await raw(m.freeHi)).forEach((x,i)=>M.free[i]|=x<<16);M.near=await u16(m.near,m.kn);M.w=map(Float32Array,await i16(m.w,m.kn),x=>x/8192);const tag=await raw(m.tag),sh=await raw(m.share);
+  const[X,Y,Z]=m.dim,n=X*Y*Z;M.n=n;this.u=new Float32Array(n*3);this.q=new Float32Array(n);M.tag=tag;M.share=map(Float32Array,sh,x=>x/255);M.sx=Y*Z;M.sy=Z;
   // the points just outside, filled from their neighbours so that nothing near the skin reads a zero
   const used=new Uint8Array(n);M.told.forEach(i=>used[i]=1);M.free.forEach(i=>used[i]=1);M.rim=[];for(let pass=0;pass<2;pass++){const now=[];for(let x=0;x<X;x++)for(let y=0;y<Y;y++)for(let z=0;z<Z;z++){const i=x*M.sx+y*Z+z;if(used[i])continue;const l=[];if(x&&used[i-M.sx])l.push(i-M.sx);if(x<X-1&&used[i+M.sx])l.push(i+M.sx);if(y&&used[i-Z])l.push(i-Z);if(y<Y-1&&used[i+Z])l.push(i+Z);if(z&&used[i-1])l.push(i-1);if(z<Z-1&&used[i+1])l.push(i+1);if(l.length)now.push([i,l])}for(const[i]of now)used[i]=1;M.rim.push(...now)}
   this.foot=[];for(let i=0;i<this.nb;i++)if(std[i*3+1]<.05)this.foot.push(i);this.zero=this.at(std);

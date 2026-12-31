@@ -1,6 +1,6 @@
 // How solid parts (muscle, tendon, bone) are shaded: fibres, sheen, soft shadows in the grooves, clean lines between neighbours.
 // The engine calls surface() once per system, and shade.before() ahead of every picture.
-import * as THREE from 'three';
+import * as THREE from './lib/three.module.min.js';
 import {GLSL} from './bend.js';
 import {MOVE} from './vessels.js';
 

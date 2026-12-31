@@ -1,5 +1,5 @@
 // The look, in one place. Everything stands on white.
-import * as THREE from 'three';
+import * as THREE from './lib/three.module.min.js';
 export const BG='#ffffff',FADE='#cfd3e2',TRACK='#6f6a86'; // the page, parts that step back, the way back to the spine
 const C=new THREE.Color(),H={};
 // a colour made for a dark page, turned into one that reads on white: same hue, deeper

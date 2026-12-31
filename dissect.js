@@ -2,11 +2,11 @@
 // An organ file holds its surfaces, its branching pipes and a block of distances (how far each point is from every boundary inside).
 // The cut face is painted from that block, so a cut can go anywhere. What each tissue looks like is in tissue.js; the words are in the chart file.
 import {us} from './us.js';
-import * as THREE from 'three';
+import * as THREE from './lib/three.module.min.js';
 import {Turn} from './turn.js';
 import {LIB,styleCode,needs} from './tissue.js';
 
-const unzip=async b64=>{const b=Uint8Array.from(atob(b64),c=>c.charCodeAt(0));return new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer())};
+import {unzip} from './unzip.js';
 const undelta16=(u8,n)=>{const a=new Uint16Array(u8.buffer,u8.byteOffset,u8.byteLength/2),o=new Uint16Array(a.length),m=a.length/n;for(let k=0;k<m;k++){let v=0;for(let i=0;i<n;i++){v=(v+a[k*n+i])&65535;o[i*m+k]=v}}return o};
 const g=x=>{const s=String(+(+x).toFixed(4));const o=/[.e]/.test(s)?s:s+'.';return +x<0?`(${o})`:o},v3=a=>`vec3(${a.map(g).join(',')})`,lin=h=>{const c=new THREE.Color(h);return[c.r,c.g,c.b]};
 const KEY=new THREE.Vector3(-.55,.62,.62).normalize(); // where the main light sits, seen from the camera

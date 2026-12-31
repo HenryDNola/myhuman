@@ -1,6 +1,6 @@
 // The outside: skin, eyes, brows, lashes, hair and clothes. One mesh that takes the shape of whoever is being shown.
 // Shape and shape changes: MakeHuman (CC0). Colour, hair, eyes and clothes are worked out here; there are no photographs in it.
-import * as THREE from 'three';
+import * as THREE from './lib/three.module.min.js';
 import {grow,whiskers,brows,lashes,sites,Rest,hairMaterial,HAIRS} from './hair.js';
 const NOISE=`float hs(vec3 p){p=fract(p*vec3(.1031,.1030,.0973));p+=dot(p,p.yxz+33.33);return fract((p.x+p.y)*p.z);}
 float ns(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(mix(mix(hs(i),hs(i+vec3(1,0,0)),f.x),mix(hs(i+vec3(0,1,0)),hs(i+vec3(1,1,0)),f.x),f.y),mix(mix(hs(i+vec3(0,0,1)),hs(i+vec3(1,0,1)),f.x),mix(hs(i+vec3(0,1,1)),hs(i+vec3(1,1,1)),f.x),f.y),f.z);}`;

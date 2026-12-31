@@ -1,6 +1,6 @@
 // The body engine. It knows how to load, draw, fade, hide, find and select parts.
 // It holds no anatomy: that all comes from the files in content/.
-import * as THREE from 'three';
+import * as THREE from './lib/three.module.min.js';
 import {Turn} from './turn.js';
 import {Shade} from './look.js';
 import {Glow} from './glow.js';
@@ -9,7 +9,7 @@ import {Blood,Chambers,MOVE,pump} from './vessels.js';
 import {BG,FADE as DIM,ink,floor} from './theme.js';
 import {BEND,GLSL,upload} from './bend.js';
 const thinInk=(s,c)=>s.def.thin?ink(c):c;
-const inflate=async(b64)=>{const b=Uint8Array.from(atob(b64),c=>c.charCodeAt(0));return new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer())};
+import {inflate} from './unzip.js';
 const undelta=(o,n,ch,bytes,out)=>{const m=n/ch;for(let k=0;k<ch;k++){let v=0;for(let i=0;i<m;i++){const at=k*m+i;v=bytes===2?(v+o[at]+(o[n+at]<<8))&65535:(v+o[at])&255;out[i*ch+k]=v}}return out};
 
 export class BodyEngine{
@@ -30,7 +30,7 @@ export class BodyEngine{
 
  // ---- adding a body system: shapes (what it looks like) + cards (what we know)
  async addSystem(def,shapes,cards){
-  const n=shapes.points,k=shapes.corners,[p8,n8,i8,f8,t8]=await Promise.all([inflate(shapes.p),inflate(shapes.n),inflate(shapes.i),shapes.f&&inflate(shapes.f),shapes.t&&inflate(shapes.t)]);const FB=f8&&undelta(f8,n*2,2,2,new Int16Array(n*2)),TN=t8&&undelta(t8,n,1,1,new Uint8Array(n));
+  const n=shapes.points,k=shapes.corners,un=async q=>{const t=shapes[q];if(!t)return t;shapes[q]=null;return inflate(t)},/* one at a time, letting go of each packed piece: kinder to a phone */p8=await un('p'),n8=await un('n'),i8=await un('i'),f8=await un('f'),t8=await un('t');const FB=f8&&undelta(f8,n*2,2,2,new Int16Array(n*2)),TN=t8&&undelta(t8,n,1,1,new Uint8Array(n));
   const P=undelta(p8,n*3,3,2,new Uint16Array(n*3)),N=undelta(n8,n*3,3,1,new Int8Array(n*3)),X=undelta(i8,k,3,2,new Uint16Array(k));
   const count=shapes.parts.length,state=new Uint8Array(count*2*4),tex=new THREE.DataTexture(state,count,2);tex.needsUpdate=true;
   const uni={...(def.moves?this.live:BEND),uS:{value:tex},uF:{value:0},uT:{value:def.thin?.75:0},uP:{value:0},uE:{value:def.shade||0}};

@@ -3,11 +3,11 @@
 import {us} from './us.js';
 import {more} from './units2.js';
 import {more3} from './units3.js';
-import * as THREE from 'three';
+import * as THREE from './lib/three.module.min.js';
 import {Turn} from './turn.js';
 import {more4} from './units4.js';
 import {ink} from './theme.js';
-import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
+import {RoundedBoxGeometry} from './lib/addons/geometries/RoundedBoxGeometry.js';
 const V=(x,y,z)=>new THREE.Vector3(x,y,z),Y=V(0,1,0),PI=Math.PI,lerp=(a,b,t)=>a+(b-a)*t,NOISE=`float hq(vec3 p){p=fract(p*vec3(.1031,.1030,.0973));p+=dot(p,p.yxz+33.33);return fract((p.x+p.y)*p.z);}float nq(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(mix(mix(hq(i),hq(i+vec3(1,0,0)),f.x),mix(hq(i+vec3(0,1,0)),hq(i+vec3(1,1,0)),f.x),f.y),mix(mix(hq(i+vec3(0,0,1)),hq(i+vec3(1,0,1)),f.x),mix(hq(i+vec3(0,1,1)),hq(i+vec3(1,1,1)),f.x),f.y),f.z);}`;
 
 // ---- the kit every close-up is built from
